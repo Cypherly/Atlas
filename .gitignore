@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+atlas-go-index
+*.sqlite3*
+.env
+
+.env.*
+*.pem
+*.key

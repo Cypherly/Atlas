@@ -1,0 +1,2 @@
+artifact: models/manifest.json
+signing_algorithm: RS256

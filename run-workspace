@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+repo=$(realpath "${1:-.}")
+if [ "$#" -gt 0 ]; then shift; fi
+cd "$(dirname "$0")"
+CGO_ENABLED=0 GOOS=linux GOARCH=$(docker version --format '{{.Server.Arch}}') go build -trimpath -o atlas-go-index callers.go
+docker build -q -t cypherly-atlas-worker:1 -f sandbox/Dockerfile .
+exec python3 server.py "$repo" "$@"

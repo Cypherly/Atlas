@@ -1,0 +1,387 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas · Cypherly Labs</title>
+<style>:root{color-scheme:light;--ink:#202a39;--muted:#536478;--line:#d8dfe7;--blue:#2453ae;font:13px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#f3f5f8}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}header{height:50px;background:#172436;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(3.5vw,16px)}.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px}.brand small{color:#c4d0df}.logo{display:grid;place-items:center;background:#bce6db;color:#122e2c;width:27px;height:27px;border-radius:6px}header a{color:white}a{color:var(--blue);text-underline-offset:3px}main{max-width:1550px;margin:auto;padding:18px max(3.5vw,14px) 40px}section,.panel,dialog{background:white;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:-.035em}h2{font-size:15px;letter-spacing:-.018em}h3{font-size:13px}small,.quiet,.ln{color:var(--muted);font-size:11.5px}.hero,.sectionhead,.sourcehead,.numbers,.filters,.downloads,.refs,.edge{display:flex;align-items:center;gap:12px}.hero{justify-content:space-between;margin:0 0 16px;flex-wrap:wrap}.hero p,#location,.row small{font-family:ui-monospace,monospace;font-size:11.5px}.numbers{gap:0}.numbers>div{border-left:1px solid var(--line);padding:0 16px}.numbers strong,.numbers span,.row small{display:block}.numbers strong{font-size:21px}.numbers span{color:var(--muted);font-size:11px}.meter{display:none}.workspace{display:grid;grid-template-columns:minmax(245px,.7fr) minmax(0,1.5fr);gap:14px;align-items:start;margin:14px 0}.sectionhead{justify-content:space-between}.filters{margin:12px 0;gap:6px}.filters input{min-width:0;flex:1}.rows{max-height:630px;overflow:auto}.row{display:block;text-align:left;width:100%;padding:9px 10px;border:0;border-bottom:1px solid #e8ecf1;border-radius:0;background:white}.row div{display:flex;justify-content:space-between;align-items:center}.row small{margin-top:3px;overflow-wrap:anywhere}.row[aria-pressed=true]{background:#edf3ff;box-shadow:inset 3px 0 var(--blue)}.pill{display:inline-block;padding:1px 7px;border-radius:4px;font-size:10.5px;background:#e8eef6;color:#334c69}.risk{background:#fff0de;color:#84400a}.pqc{background:#dff3e9;color:#20563b}button,input,select,textarea{font:inherit;font-size:12px;border:1px solid #bac5d3;border-radius:5px;padding:6px 9px;color:inherit;background:white}button,summary{cursor:pointer}button:hover{background:#eef3f9}button:disabled{opacity:.55}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #2866d0;outline-offset:2px}#startscan,#ask{background:var(--blue);color:white;border-color:var(--blue)}#newscan{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin-top:8px}#newscan label,#providerForm label{display:grid;gap:4px;color:var(--muted);font-size:11.5px}#pastebox{flex:1 1 100%}#pastebox br{display:none}#scanmsg:empty{display:none}.sourcehead{flex-wrap:wrap;margin:12px 0 7px}.sourcehead h3{margin-right:auto}.code{background:#152131;color:#e2e8f1;padding:9px 0;border-radius:6px;overflow:auto;font:12px/1.65 ui-monospace,monospace}.code>div{white-space:pre;min-width:max-content;padding-right:12px}.ln{display:inline-block;width:42px;text-align:right;padding-right:12px;color:#9caec2}.focus{background:#26394c}.alert{background:#493b32}mark{color:#211505;background:#ffd48c;border-radius:2px}.factbox,.ai{padding:12px 0}.factbox p,.refs,#runtime,#answer p{margin:5px 0}.refs,.downloads{flex-wrap:wrap}.ai,details:not(.panel){border-top:1px solid var(--line);margin-top:8px;padding-top:12px}.ai input{width:min(100%,430px);margin:7px 4px 6px 0}.edge{padding:4px 0;overflow-wrap:anywhere}.panel,#exports{margin-top:12px}.downloads{margin-top:10px}.wrap{overflow-wrap:anywhere}dialog{width:min(530px,94vw);max-height:82vh}dialog::backdrop{background:#15223588}#library{width:min(720px,94vw)}#entries article{border-top:1px solid var(--line);padding:9px 0}#entries small,#entries a{margin-left:8px}#providerForm{display:grid;gap:10px;margin-top:14px}#destination{overflow-wrap:anywhere}.ai .sectionhead{flex-wrap:wrap}@media(max-width:760px){.workspace{grid-template-columns:1fr}.rows{max-height:240px}.numbers>div{padding:0 8px}main{padding-top:12px}.hero{gap:8px}#newscan label,#single,#startscan{width:100%!important}.filters{flex-wrap:wrap}.filters select{max-width:100%}.ai input{width:100%}.numbers strong{font-size:17px}}
+.projectRow{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}.projectRow a{font-weight:600;overflow-wrap:anywhere}#sourceChoices{border:0;padding:0;margin:0}#sourceChoices legend{font-size:11.5px;color:var(--muted)}#newscan #sourceChoices label{display:inline-flex;align-items:center;padding:5px 6px;cursor:pointer}#sourceChoices input{margin:0;accent-color:var(--blue)}#localPicker{position:relative}#localPicker summary{padding:6px 10px;border:1px solid var(--line);border-radius:5px}.pickerPanel{position:absolute;z-index:3;background:white;padding:12px;width:min(340px,80vw);border:1px solid var(--line);box-shadow:0 5px 16px #0002;border-radius:6px}#pathResults{max-height:220px;overflow:auto}#pathResults button{display:block;width:100%;text-align:left;border:0;overflow-wrap:anywhere}#pathStatus{color:var(--muted);font-size:11px}.threatChain{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;cursor:pointer}.threatChain b{padding:.4rem;border:1px solid currentColor;border-radius:.3rem}.threatChain.inferred b{border-style:dashed}#threatView details{margin:.65rem 0}#threatView pre{white-space:pre-wrap}:root{color-scheme:dark;--ink:#e9efef;--muted:#a0b0b0;--line:#2b3638;--blue:#66efad;background:#0d1214;color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
+body{min-height:100vh}header{height:64px;padding:0 30px;background:#0a0e10;border-bottom:1px solid var(--line)}.brand{color:#edf5f1;text-decoration:none;font-weight:730;letter-spacing:-.035em;font-size:18px}.brand img{width:34px;height:34px;object-fit:contain;border-radius:7px}.brand em{font-style:normal;color:var(--blue)}.brand small{margin-left:10px;padding-left:17px;border-left:1px solid #445055;color:#b0bdbc;font:12px ui-monospace,monospace;letter-spacing:.02em}header>a:last-child,.downloads a{border:1px solid var(--line);border-radius:6px;padding:7px 13px;text-decoration:none;font-weight:600}main{max-width:1520px;padding:32px clamp(16px,4vw,64px) 60px}.hero{margin-bottom:24px;gap:22px}.hero h1,#projectHome>h1{font-size:clamp(31px,4vw,48px);line-height:1.12;letter-spacing:-.055em}.hero p{margin-bottom:8px;color:var(--muted);overflow-wrap:anywhere}.numbers{gap:10px}.numbers>div{padding:10px 17px;background:#151d20;border:1px solid var(--line);border-radius:8px;min-width:95px}.numbers strong{font-size:24px;line-height:1.2}.numbers span{font-size:12px}.sectionhead{gap:8px;flex-wrap:wrap}section,.panel,dialog,.pickerPanel{background:#151c1f;color:var(--ink);border-color:var(--line);border-radius:12px;padding:clamp(16px,2vw,26px)}dialog::backdrop{background:#020606bd}.atlasNav{display:flex;gap:3px;overflow-x:auto;padding:0 0 1px;border-bottom:1px solid var(--line);margin:0 0 22px}.atlasNav button{background:transparent;border:0;border-radius:0;padding:11px 14px;color:var(--muted);flex:none;font-weight:580}.atlasNav button[aria-current=page]{box-shadow:inset 0 -2px var(--blue);color:var(--blue)}button,input,select,textarea{background:#101719;border-color:#394549;font-size:13px;padding:8px 11px;border-radius:6px}button:hover,.downloads a:hover,header>a:last-child:hover{background:#243034}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline-color:var(--blue)}#ask,#startscan,#threatRun,#aiRun{background:#71edae;color:#062719;font-weight:700;border:0}#ask:hover,#startscan:hover,#threatRun:hover,#aiRun:hover{background:#a0ffce}h2{font-size:20px;letter-spacing:-.035em}h3{font-size:16px}small,.quiet{font-size:12px}.dashboardGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}.dashboardGrid section{margin:0}.overviewCard{background:linear-gradient(110deg,#172b24,#142021 72%);border-color:#355248}.overviewStat{font-size:44px;line-height:1.15;font-weight:650;letter-spacing:-.055em;margin:17px 0 4px}.overviewList{display:grid;gap:6px;margin-top:16px}.overviewList button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:12px}.overviewList button strong{font-variant-numeric:tabular-nums}.overviewList button:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--swatch,#73e9b1)}.overviewList button span{flex:1}.distBar{display:flex;height:9px;overflow:hidden;border-radius:8px;gap:2px;margin-top:18px}.overviewLink{margin-top:16px}.workspace{margin:0;grid-template-columns:minmax(270px,.78fr) minmax(0,1.55fr);gap:16px}.row,.projectRow{background:transparent;color:var(--ink);border-color:var(--line)}.row{padding:11px}.row[aria-pressed=true]{background:#193128}.row small{color:#9eafae}.pill{background:#293841;color:#c8e1ed}.risk{background:#423323;color:#ffd096}.pqc{background:#1c392c;color:#87e9aa}.code,pre{background:#0b1115;color:#dfebe8;border-radius:7px}.code{border:1px solid var(--line);padding-block:14px}.focus{background:#20392f}.alert{background:#443323}pre{padding:8px;overflow:auto;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}.code .ln{color:#90a39d}.panel>summary{font-size:19px;font-weight:630}.panel>p,#flowPanel>p{margin:12px 0;color:var(--muted)}#threatView>details,#flowRows>details{background:#11191b;border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-wrap:anywhere}#threatView>details>summary{font-weight:600}.threatChain b{background:#192a26;color:#b7ebcc;border-color:#385549;font-weight:550}.threatChain span{color:var(--blue)}#threatView pre{font-size:12px}.atlasPage[hidden]{display:none!important}.atlasPage>.panel:first-child,.atlasPage>section:first-child{margin-top:0}#projectHome{max-width:1140px;margin:auto}#projectHome>h1{margin-bottom:20px}#homeTools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}#homeTools input{max-width:100%}.projectRow{padding:12px 2px}.projectRow a{color:var(--ink);text-decoration:none}.projectRow a:hover{color:var(--blue)}#newscan{gap:14px}.downloads a{color:var(--blue)}#newscan #sourceChoices label{padding:8px}input[type=checkbox],input[type=radio]{accent-color:var(--blue)}#projectAI select{color:var(--ink)}.filters input{width:100px}.refs a{overflow-wrap:anywhere}.sourcehead a{margin-left:auto}#homeNew{scroll-margin-top:12px}
+@media(max-width:780px){header{padding:0 16px;height:54px}main{padding-top:22px}.hero{display:grid;gap:15px}.numbers>div{min-width:0;flex:1;padding:8px 13px}.numbers{width:100%}.dashboardGrid,.workspace{grid-template-columns:1fr}.atlasNav button{padding:10px}.atlasNav{margin-bottom:14px}.overviewStat{font-size:34px}.projectRow small{font-size:11px}.filters select{flex:1}.threatChain{display:grid}.threatChain span{transform:rotate(90deg);justify-self:start}.brand small{padding-left:10px;margin-left:2px}.rows{max-height:260px}#threatPanel label{display:block;margin:8px 0}#threatSearch{max-width:100%}.workspace>*{width:100%}.sourcehead a{margin-left:0}}
+#page-review,#aiMap,#aiMap section{overflow-wrap:anywhere;min-width:0}#aiMap pre,#aiFiles{max-width:100%}#sourceSamples{margin:18px 0 0;padding:0;list-style:none}#sourceSamples li+li{border-top:1px solid var(--line)}#sourceSamples button{width:100%;text-align:left;background:transparent;border:0;padding:8px 0;color:#badbc8;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace}#aiMap select{max-width:100%;min-width:0} .workspaceLinks,.libraryControls{display:flex;align-items:center;gap:10px}.workspaceLinks a{padding:8px;text-decoration:none}.workspaceLinks button{white-space:nowrap}.libraryTitle{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:32px 0}.libraryTitle h1{margin:0;font-size:clamp(32px,5vw,52px);letter-spacing:-.045em}.libraryTitle p{margin:8px 0;color:var(--muted)}#createProject{background:#a3edbe;color:#10231b;border:0;font-weight:700;padding:12px 22px;white-space:nowrap}.libraryPanel,#scanPanel{border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,30px);background:#101719;margin-bottom:20px}#homeTools{padding-bottom:18px;border-bottom:1px solid var(--line)}#homeTools h2{margin:0}#libraryCount{font-size:14px;color:#a7c8ba}.libraryItem{display:grid;grid-template-columns:minmax(0,1fr) 10em 9em;align-items:center;gap:14px;padding:18px 4px;border-bottom:1px solid var(--line)}.libraryItem:last-child{border:0}.libraryItem a{color:var(--ink);font-weight:650;overflow-wrap:anywhere}.libraryItem time,.libraryItem span{color:#b2c5be;font-size:14px}.libraryItem span{text-align:right}#scanPanel{scroll-margin-top:15px}#providerDialog::backdrop{background:#000a}@media(max-width:650px){.libraryTitle{align-items:flex-start;flex-wrap:wrap;padding:18px 0}.libraryControls{width:100%;flex-wrap:wrap}.libraryControls input{flex:1;min-width:9em}.libraryItem{grid-template-columns:1fr auto;gap:5px}.libraryItem a{grid-column:1/-1}.workspaceLinks{gap:2px}header .brand small{display:none}}
+ .brandMark{width:31px;height:34px;display:inline-block;background:#9be6b8;clip-path:polygon(50% 0,98% 25%,98% 40%,50% 16%,17% 33%,17% 67%,50% 84%,98% 60%,98% 75%,50% 100%,2% 75%,2% 25%)}.wordmark{letter-spacing:-.045em}.brand .wordmark em{font-weight:450;color:#a1ceb4}#providerForm input{width:100%;box-sizing:border-box;min-height:42px}#providerForm details{padding:10px 0}#providerForm summary{cursor:pointer}#providerForm label{font-size:14px;margin:8px 0}#providerDialog{color:var(--ink);background:#121a1a;padding:22px;width:min(440px,90vw);box-sizing:border-box}#providerDialog h2{margin:0}#providerForm button[type=submit]{background:#a3edbe;color:#10231b;font-weight:700}#providerState{color:#aac4b6}</style>
+<header><a class="brand" href="/" aria-label="Cypherly Labs Atlas projects"><span class="brandMark" aria-hidden="true"></span><span class="wordmark">Cypherly <em>Labs</em></span><small>Atlas</small></a><nav class="workspaceLinks" aria-label="Workspace"><a href="/">Projects</a><button id="globalSettings">AI settings</button></nav></header><main><div id="projectReview" hidden><div class="hero"><div><p id="repo">Local workspace</p><h1>Cryptography review</h1><div class="meter" id="meter" aria-hidden="true"></div></div><div class="numbers" id="numbers"></div></div>
+</div><div id="projectHome" hidden><div class="libraryTitle"><div><h1>Project library</h1><p>Review cryptography findings and plan migration across your projects.</p></div><button id="createProject">New scan</button></div>
+<section class="libraryPanel"><div id="homeTools"><h2>Saved projects <span id="libraryCount"></span></h2><div class="libraryControls"><input type="search" id="filterProjects" aria-label="Search projects" placeholder="Search projects"><select id="projectOrder" aria-label="Sort projects"><option value="recent">Newest first</option><option value="name">Name A–Z</option><option value="count">Most findings</option></select></div></div><div id="projectList" aria-live="polite"></div></section>
+<section id="scanPanel" hidden><div class="sectionhead"><h2 id="homeNew">New scan</h2><button id="closeScan">Close</button></div>
+<form id="newscan"><label>Project name (optional)<input id="projectName" maxlength="120" placeholder="Use source name"></label><fieldset id="sourceChoices"><legend>Source</legend><label><input type="radio" name="source" value="github" checked>GitHub</label><label><input type="radio" name="source" value="gitlab" >GitLab</label><label><input type="radio" name="source" value="path" >Local Folder</label><label><input type="radio" name="source" value="code" >Paste code</label></fieldset>
+<label id="singlelabel"><span id="inputlabel">GitHub repository URL</span> <input id="single" required placeholder="https://github.com/google/uuid" style="width:min(100%,350px)"></label>
+<details id="localPicker" hidden><summary>Browse files and folders</summary><div class="pickerPanel"><label>Search selected repository<input id="pathQuery" type="search" placeholder="Search by name or path"></label><p id="pathStatus" role="status"></p><div id="pathResults"></div></div></details>
+<label id="authbox">Repository access <select id="access"><option value="public">Public repository</option><option value="token">One-time read token</option><option value="saved">Saved provider credential</option></select></label>
+<label id="tokenbox" hidden>Read token <input type="password" id="repotoken" autocomplete="off"></label>
+<div id="pastebox" hidden><label>Filename <input id="filename" value="example.py"></label><br><label>Source code <textarea id="snippet" rows="6" style="width:100%;font-family:monospace"></textarea></label></div>
+<button id="startscan">Scan in sandbox</button><p id="scanmsg" role="status" aria-live="polite"></p></form></section>
+</div><div id="projectFindings" hidden><div class="workspace"><section><div class="sectionhead"><h2>Finding queue</h2><small id="count"></small></div><div class="filters"><input type="search" id="search" aria-label="Search findings" placeholder="Search files or algorithms"><select id="status" aria-label="Assessment"><option value="">All assessments</option></select></div><div class="rows" id="rows"></div></section>
+<section><div class="sectionhead"><h2 id="alg">Evidence</h2><span id="badge"></span></div><p class="quiet wrap" id="location"></p><div class="sourcehead"><h3>Source evidence</h3><label class="context"><input id="expand" type="checkbox"> More context</label><a id="upstream" target="_blank" rel="noreferrer" hidden>View on GitHub ↗</a></div><div id="source" class="code"></div><div class="factbox"><strong id="fact"></strong><p id="scope"></p><div id="refs" class="refs"></div><p id="calls"></p><small id="runtime"></small></div><details><summary>Evidence map</summary><div class="map" id="map"></div></details>
+<div class="ai"><div class="sectionhead"><h3>AI code review</h3><button id="settings">Model settings</button></div><input id="question" aria-label="Question about the selected source" maxlength="1000" value="What can we establish from this code, and what should we test?"><button id="ask">Review evidence ↗</button><p><small>Review sends the displayed excerpt, finding and question to <span id="destination">the workspace provider</span>.</small></p><div id="answer" aria-live="polite"></div></div></section></div>
+<details id="threatPanel" class="panel"><summary>Threat model and PQC exposure</summary><p id="threatCoverage" aria-live="polite"></p><label>Find a workflow or algorithm <input type="search" id="threatSearch"></label> <label><input type="checkbox" id="threatPqc"> Sections with potential quantum exposure</label><p><button id="threatRun">Review remaining project files</button> Sends retained source to the configured model.</p><p id="pqcOverview"></p><div id="threatView"></div></details><section id="flowPanel" hidden><h2>Source traces</h2><p id="flowCoverage" class="quiet"></p><label><input type="checkbox" id="flowAlerts"> Show trace alerts only</label> <label>Filter by file, operation or result <input type="search" id="flowFilter"></label><div id="flowRows"></div></section><details class="panel" id="projectAI"><summary>Project AI review</summary><p>Select up to eight files. The model receives the previewed source and Atlas traces drawn from those lines. Older projects contain finding excerpts only.</p><label>Source files <select id="aiFiles" multiple size="7" style="display:block;width:100%"></select></label><details><summary>Preview selected source</summary><pre id="aiPreview" style="overflow:auto;max-height:20rem"></pre></details><button id="aiRun" disabled>Review selected files</button> <button id="aiSettings">Model settings</button><p id="aiStatus" role="status"></p><div id="aiMap"></div></details><details class="panel"><summary id="coverage">Scan coverage</summary><ul id="gaps"></ul></details><section class="panel" style="margin-bottom:16px"><div class="sectionhead"><h2>Algorithm catalogue</h2><button type="button" id="browse">Browse definitions</button></div></section>
+<dialog id="library"><div class="sectionhead"><h2>Algorithm catalogue</h2><button id="closeLibrary">Close</button></div><label>Find an algorithm<input type="search" id="lookup" placeholder="Name, family or assessment"></label><div id="entries"></div></dialog>
+<section id="exports"><h2>Export inventory</h2><p class="quiet">NACSA Table 2 uses the CBOM columns from Directive No. 9, page 8. Each candidate cites a source location. Owners confirm actual usage, function, library, key length and agility before submission.</p><div class="downloads" id="downloads"><a href="/catalogue.json" download="atlas-catalogue.json">Algorithm catalogue</a></div></section></div></main>
+<dialog id="providerDialog" aria-labelledby="settingsTitle"><div class="sectionhead"><h2 id="settingsTitle">AI settings</h2><button id="cancelProvider" type="button">Close</button></div><p id="providerState"></p><form id="providerForm"><label>API key<input id="llmkey" type="password" autocomplete="off" placeholder="Paste your API key" autofocus></label><small>Kept in memory until you leave or reload this page. Review sends selected source to your provider.</small><details id="providerAdvanced"><summary>Endpoint and model</summary><label>API base URL<input id="endpoint" type="url" required></label><label>Model ID<input id="model" required></label></details><button type="submit">Apply settings</button><button type="button" id="workspaceProvider">Use workspace settings</button></form></dialog>
+<script>
+const $=id=>document.getElementById(id), n=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});let data,selected,sourceDigest,epoch=0;
+let provider=null;
+async function requestReview(route, options){
+ const destination=provider?provider.base:'the configured workspace model';
+ const scope=route==='explain'?'the displayed excerpt, finding and question':'selected source lines, paths, and related evidence. The reviewer may request additional indexed files';
+ if(!window.confirm('Send '+scope+' to '+destination+'?')) return new Response(JSON.stringify({error:'Review cancelled.'}),{status:400});
+ return fetch(route,options);
+}
+function openSettings(){
+ $('providerState').textContent=provider?'Using '+provider.model+' for AI review.':'Using workspace settings. Add your own key to use OpenAI.';
+ $('endpoint').value=provider?.base||'https://api.openai.com/v1';
+ $('model').value=provider?.model||'gpt-6.2-sol';
+ $('llmkey').value=provider?.key||'';
+ $('llmkey').setCustomValidity('');
+ $('providerAdvanced').open=false;
+ $('providerDialog').showModal();
+ $('llmkey').focus();
+}
+$('globalSettings').onclick=$('settings').onclick=openSettings;
+$('cancelProvider').onclick=()=>$('providerDialog').close();
+$('providerDialog').onclose=()=>{$('llmkey').value=''};
+function applyProvider(value){
+ provider=value;
+ $('destination').textContent=provider?provider.model+' at '+provider.base:'the workspace provider';
+ $('globalSettings').textContent=provider?'AI settings · configured':'AI settings';
+ $('providerDialog').close();
+ if(reviewSources)updatePreview();
+}
+$('workspaceProvider').onclick=()=>applyProvider(null);
+$('llmkey').oninput=$('endpoint').oninput=()=>$('llmkey').setCustomValidity('');
+$('providerForm').addEventListener('invalid',event=>{if(event.target.closest('details'))$('providerAdvanced').open=true},true);
+$('providerForm').onsubmit=event=>{
+ event.preventDefault();
+ const base=$('endpoint').value.trim(),model=$('model').value.trim(),key=$('llmkey').value.trim();
+ if(new URL(base).hostname==='api.openai.com'&&!key){$('llmkey').setCustomValidity('Enter your OpenAI API key.');$('llmkey').reportValidity();return}
+ applyProvider({base,model,key});
+};
+let reviewSources;
+const threatPanel=$('threatPanel');
+let threatSources={}, threatSections=[], projectAssessments=[];
+const pathKey=paths=>JSON.stringify([...paths].sort());
+async function loadThreatGraph(){
+ const responses=await Promise.all(['threat-model','review-input'].map(url=>fetch(url)));
+ if(responses.some(r=>!r.ok))throw Error('Project model unavailable');
+ const [graph,input]=await Promise.all(responses.map(r=>r.json()));
+ threatSections=graph.sections;projectAssessments=graph.pqc||[];threatSources=input.sources;
+ const covered=new Set(threatSections.flatMap(s=>s.paths));
+ $('threatCoverage').textContent=covered.size+' of '+Object.keys(threatSources).length+' files with saved source reviewed. '+(data?.gaps?.length||0)+' files skipped by the scanner. Reviews cover the retained lines.';
+ renderThreatGraph();
+}
+function renderThreatGraph(){
+ const view=$('threatView');view.replaceChildren();
+ const inventory=new Set(projectAssessments.flatMap(s=>s.operations.filter(o=>o.assessment==='exposed').map(o=>o.algorithm)));
+ $('pqcOverview').textContent=projectAssessments.length+' sections assessed for PQC. Algorithms reported exposed: '+([...inventory].join(', ')||'none reported')+'.';
+ const query=$('threatSearch').value.trim().toLowerCase();
+ for(const section of threatSections){
+  const assessment=projectAssessments.find(a=>pathKey(a.paths)===pathKey(section.paths));
+  const selected=(assessment?.operations||[]).filter(f=>f.assessment==='exposed');
+  if($('threatPqc').checked&&!selected.length)continue;
+  if(query&&!JSON.stringify([section,assessment]).toLowerCase().includes(query))continue;
+  const group=n('details','');group.append(n('summary',section.paths.map(p=>p.split('/').pop()).join(' · ')));
+  for(const w of section.workflows){
+   const row=n('details',''),chain=n('summary','');
+   chain.className='threatChain '+w.status;
+   for(const value of [w.entry,w.boundary,w.operation,w.asset]){
+    if(chain.childNodes.length)chain.append(n('span','→'));
+    chain.append(n('b',value));
+   }
+   row.append(chain,n('p','Protection goal: '+w.goal),n('p','Adversary: '+w.adversary+' · Protection lifetime: '+w.lifetime),n('p',w.status+' · Evidence gaps: '+w.gap));
+   for(const ref of w.evidence)row.append(n('small',ref.path+':'+ref.line),n('pre',threatSources[ref.path]?.find(r=>r.line===ref.line)?.text||''));
+   group.append(row);
+  }
+  if(!section.workflows.length)group.append(n('p','No workflow identified in these lines.'));
+  for(const op of assessment?.operations||[]){
+   const item=n('details','');item.append(n('summary',op.algorithm+' · '+op.assessment),n('p',op.use),n('p',op.condition));
+   for(const ref of op.evidence)item.append(n('small',ref.path+':'+ref.line),n('pre',threatSources[ref.path]?.find(r=>r.line===ref.line)?.text||''));
+   group.append(item);
+  }
+  if(assessment){
+   for(const gap of assessment.gaps)group.append(n('p','Unresolved: '+gap));
+   for(const path of assessment.context.filter(p=>!section.paths.includes(p))){
+    const button=n('button','Related source · '+path);
+    button.onclick=()=>{$('threatSearch').value=path;renderThreatGraph()};group.append(button);
+   }
+  }
+  view.append(group);
+ }
+ if(!view.childNodes.length)view.append(n('p','No matching saved sections.'));
+}
+threatPanel.ontoggle=()=>{if(threatPanel.open)loadThreatGraph().catch(e=>$('threatCoverage').textContent=e.message)};
+$('threatSearch').oninput=renderThreatGraph;$('threatPqc').onchange=renderThreatGraph;
+$('threatRun').onclick=async()=>{
+ const btn=$('threatRun');btn.disabled=true;
+ try{
+  await loadThreatGraph();
+  const covered=new Set(threatSections.flatMap(s=>s.paths)),pending=Object.keys(threatSources).sort().filter(p=>!covered.has(p));
+  async function reviewPaths(paths){
+   const r=await requestReview('project-review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({paths,provider})});
+   if(!r.ok&&r.status===422&&paths.length>1){for(const p of paths)await reviewPaths([p]);return}
+   if(!r.ok)throw Error((await r.json()).error||'Review failed');
+  }
+  for(let i=0;i<pending.length;i+=4){$('threatCoverage').textContent='Modeling and reviewing files '+(i+1)+'–'+Math.min(i+4,pending.length)+' of '+pending.length;await reviewPaths(pending.slice(i,i+4))}
+  await loadThreatGraph();
+  const done=new Set(projectAssessments.map(a=>pathKey(a.paths)));
+  for(const section of threatSections.filter(s=>!done.has(pathKey(s.paths)))){
+   $('threatCoverage').textContent='Assessing quantum exposure: '+section.paths[0];
+   const r=await requestReview('pqc-review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({paths:section.paths,provider})});
+   if(!r.ok)throw Error((await r.json()).error||'PQC review failed');
+  }
+  await loadThreatGraph();
+ }catch(e){$('threatCoverage').textContent=e.message+' Completed sections are saved.'}finally{btn.disabled=false}
+};
+
+function chosen(){return Array.from($('aiFiles').selectedOptions,o=>o.value)}
+function updatePreview(){
+ const paths=chosen();
+ $('aiPreview').textContent=paths.map(p=>p+'\n'+reviewSources[p].map(r=>r.line+'  '+r.text).join('\n')).join('\n\n');
+ $('aiRun').disabled=!paths.length||paths.length>8;
+ $('aiStatus').textContent='Destination: '+$('destination').textContent;
+}
+function renderReview(result){
+ const target=$('aiMap');target.replaceChildren();
+ if(!result)return;
+ target.append(n('h3','Saved evidence map'),n('small',result.paths.join(' · ')));
+ if(!result.findings.length)target.append(n('p','The model returned no findings for these lines.'));
+ for(const [index,finding] of result.findings.entries()){
+   const box=n('section','');box.append(n('strong',finding.status+' · '+finding.summary));
+   if(finding.quantum_assessment){
+     const badge=n('p','Quantum assessment · '+finding.quantum_assessment+' · ');
+     const guide=n('a','NIST IR 8547');guide.href='https://csrc.nist.gov/pubs/ir/8547/final';guide.target='_blank';guide.rel='noreferrer';badge.append(guide);box.append(badge);
+   }
+   const flow=n('ol','');
+   for(const ref of finding.evidence){
+     const li=n('li',ref.role+' — '+ref.path+':'+ref.line);
+     const row=reviewSources[ref.path]?.find(r=>r.line===ref.line);
+     if(row)li.append(n('pre',row.text));flow.append(li);
+   }
+   const check=n('details','');check.append(n('summary','Judge this conclusion'));
+   const paths=[...new Set(finding.evidence.map(r=>r.path))];
+   const preview=n('details','');preview.append(n('summary','Preview source sent to judge'));
+   const source=n('pre',paths.map(p=>p+'\n'+reviewSources[p].map(r=>r.line+'  '+r.text).join('\n')).join('\n\n'));
+   source.style.cssText='max-height:18rem;overflow:auto';
+   preview.ontoggle=()=>{if(preview.open&&!source.isConnected)preview.append(source)};
+   const focus=n('select','');focus.setAttribute('aria-label','Judge focus location');
+   finding.evidence.forEach((r,i)=>focus.append(new Option(r.path+':'+r.line+' · '+r.role,i)));
+   focus.selectedIndex=finding.evidence.length-1;
+   const label=n('label','Judge focus location ');label.append(focus);
+   const siteResults=[...(result.siteJudges?.[index]||[])];
+   const run=n('button','Run judge');const output=n('div','');
+   function show(j){output.replaceChildren(n('strong',j.verdict+' · '+j.model),n('p',j.reason));for(const r of j.evidence){output.append(n('small',r.path+':'+r.line),n('pre',reviewSources[r.path].find(v=>v.line===r.line).text))}}
+   const dest=n('small','');
+   check.ontoggle=()=>{if(check.open)dest.textContent=' Sends the claim and previewed source to '+$('destination').textContent};
+   focus.onchange=()=>{const ref=finding.evidence[focus.selectedIndex];const j=siteResults.find(j=>j.site.path===ref.path&&j.site.line===ref.line&&j.site.role===ref.role);if(j)show(j);else output.replaceChildren()};
+   run.onclick=async()=>{run.disabled=true;focus.disabled=true;try{
+     const response=await requestReview('judge',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({index,claim:finding,provider,site:finding.evidence[focus.selectedIndex]})});
+     const verdict=await response.json();if(!response.ok)throw Error(verdict.error);siteResults.unshift(verdict);show(verdict);check.firstChild.textContent='Judge verdict · '+verdict.verdict;
+   }catch(e){output.textContent=e.message}finally{run.disabled=false;focus.disabled=false}};
+   if(result.judges?.[index]){show(result.judges[index]);check.firstChild.textContent='Judge verdict · '+result.judges[index].verdict}
+   if(siteResults.length){const last=siteResults[siteResults.length-1];focus.selectedIndex=finding.evidence.findIndex(r=>r.path===last.site.path&&r.line===last.site.line&&r.role===last.site.role);show(last);check.firstChild.textContent='Judge verdict · '+last.verdict}
+   check.append(label,preview,run,dest,output);box.append(flow,check);target.append(box);
+ }
+}
+$('aiSettings').onclick=()=>$('settings').click();
+$('aiFiles').onchange=updatePreview;
+$('projectAI').ontoggle=async()=>{
+ if(!$('projectAI').open||reviewSources)return;
+ try{
+ const response=await fetch('review-input');if(!response.ok)throw Error();
+ const input=await response.json();reviewSources=input.sources;
+ for(const p of Object.keys(reviewSources).sort())$('aiFiles').append(new Option(p,p));
+ renderReview(input.review);updatePreview();
+ }catch{$('aiStatus').textContent='Project source unavailable.'}
+};
+$('aiRun').onclick=async()=>{
+ $('aiRun').disabled=true;$('aiFiles').disabled=true;$('aiStatus').textContent='Reviewing selected source…';
+ try{
+ const response=await requestReview('project-review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({paths:chosen(),provider})});
+ const result=await response.json();if(!response.ok)throw Error(result.error||'Review failed');
+ renderReview(result);$('aiStatus').textContent='Review saved.';
+ }catch(error){$('aiStatus').textContent=error.message}
+ finally{$('aiFiles').disabled=false;$('aiRun').disabled=false}
+};
+const colors=['#e69870','#a5ceb2','#cdc694','#a8a7ce','#8caaae'];
+function attention(f){return ['Legacy','Quantum-vulnerable'].includes(f.status)}
+function pill(f){const p=n('span',f.status);p.className='pill '+(attention(f)?'risk':f.status==='PQC family'?'pqc':'');return p}
+function filtered(){const q=$('search').value.toLowerCase();return data.findings.filter(f=>(!$('status').value||f.status===$('status').value)&&(f.path+' '+f.algorithm).toLowerCase().includes(q))}
+function draw(list){$('rows').replaceChildren();$('count').textContent=list.length+(list.length===1?' match':' matches');for(const f of list.slice(0,250)){const b=n('button','');b.className='row'+(attention(f)?' attention':'');b.setAttribute('aria-pressed',String(selected?.id===f.id));const head=n('div','');head.append(n('strong',f.algorithm),pill(f));b.append(head,n('small',f.path+':'+f.line+' · '+f.kind));b.onclick=()=>select(f);$('rows').append(b)}if(list.length>250)$('rows').append(n('small','First 250 matches. Narrow the filter for more.'));if(!list.length)$('rows').append(n('p','No matching findings.'))}
+function edge(a,b){const d=n('div','');d.className='edge';d.append(n('span',a),n('small','→'),n('span',b));$('map').append(d)}
+async function select(f){const ticket=++epoch;selected=f;draw(filtered());$('source').replaceChildren();$('map').replaceChildren();$('answer').replaceChildren();$('ask').disabled=true;$('alg').textContent=f?.algorithm||'Evidence';$('badge').replaceChildren();$('location').textContent='';$('fact').textContent='';$('scope').textContent='';$('upstream').hidden=true;$('refs').replaceChildren();$('calls').textContent='';$('runtime').textContent='';if(!f)return;if((data.github||data.provider==='GitLab')&&data.revision){const link=$('upstream');link.textContent='View on '+(data.provider||'GitHub')+' ↗';link.href=(data.provider==='GitLab'?'https://gitlab.com/'+data.repo+'/-/blob/':'https://github.com/'+data.github+'/blob/')+data.revision+'/'+f.path.split('/').map(encodeURIComponent).join('/')+'#L'+f.line;link.hidden=false;}$('badge').append(pill(f));$('location').textContent=f.path+':'+f.line;edge(f.path+':'+f.line,f.algorithm);for(const [path,refs] of Object.entries(data.artifacts)){if(refs.some(r=>r.path===f.path)&&refs.length>1){$('map').append(n('small','Shared artifact reference'));for(const r of refs)edge(r.path+':'+r.line,path)}}$('fact').textContent=f.evidence;
+$('scope').textContent=['MD5','SHA-1'].includes(f.algorithm)?'Collision resistance is weak. Review whether this use protects authenticity or generates an identifier.':f.status==='Quantum-vulnerable'?'Review the role of this public-key operation and the systems that depend on it.':f.status==='PQC family'?'Check whether deployment actually selects this algorithm and parameter set.':'Check effective parameters and the active execution path.';const refs=f.sources||{};for(const [title,url] of [['Family definition',refs.definition],[refs.assessmentLabel,refs.assessment]]){if(!url)continue;const a=n('a',title+' ↗');a.href=url;a.target='_blank';a.rel='noreferrer';$('refs').append(a)}
+const reports=f.reportedObservations||[];$('runtime').textContent=reports.length?reports.map(o=>'Reported in '+o.environment+' · '+o.algorithm+' · '+o.observed_at+' · '+o.source).join(' | '):'Deployment evidence: no observation supplied.';
+const related=data.sourceFlow?.flows?.filter(flow=>flow.steps.some(s=>s.path===f.path&&s.line===f.line))||[];
+if(related.length){const b=n('button','View source traces for this file');b.onclick=()=>{$('flowFilter').value=f.path;displayFlows();goView('traces')};$('map').append(b)}
+if(f.function){$('calls').textContent='Enclosing function: '+f.function+' · '+f.directCalls.length+' same-package call site(s)';for(const c of f.directCalls)edge(c.path+':'+c.line,f.function)}
+try{const res=await fetch('source/'+f.id+($('expand').checked?'?context=expanded':''));if(!res.ok)throw Error();const preview=await res.json();if(ticket!==epoch)return;const lines=preview.lines;sourceDigest=preview.digest;for(const r of lines){const row=n('div',''),ln=n('span',String(r.line));ln.className='ln';row.append(ln);const chars=Array.from(r.text);const start=f.column;const end=start+Array.from(f.token||'').length;
+if(r.line===f.line && f.token && chars.slice(start,end).join('')===f.token){row.append(document.createTextNode(chars.slice(0,start).join('')),n('mark',f.token),document.createTextNode(chars.slice(end).join('')))}else{row.append(document.createTextNode(r.text))}
+if(r.line===f.line)row.className='focus'+(attention(f)?' alert':'');$('source').append(row)}$('ask').disabled=false}catch{if(ticket===epoch)$('source').textContent='Source unavailable. Refresh the inventory.'}}
+function filter(){const list=filtered();select(list.find(f=>f.id===selected?.id)||list[0])}
+$('expand').onchange=()=>select(selected);$('search').oninput=filter;$('status').onchange=filter;
+$('ask').onclick=async()=>{const ticket=epoch;$('ask').disabled=true;$('answer').textContent='Reviewing source…';try{const r=await requestReview('explain',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:selected.id,digest:sourceDigest,provider,expanded:$('expand').checked,question:$('question').value})});const j=await r.json();if(ticket!==epoch)return;if(!r.ok)throw Error(j.error||'Review unavailable');$('answer').replaceChildren();for(const [key,label] of [['observation','AI interpretation'],['hypothesis','What remains uncertain'],['test','Suggested test']])$('answer').append(n('strong',label),n('p',j[key]));$('answer').append(n('small','Source lines '+j.lines.join(', ')))}catch(e){if(ticket===epoch)$('answer').textContent=e.message}finally{if(ticket===epoch)$('ask').disabled=false}};
+function rank(f){return (f.kind==='Test reference'?10:0)+(attention(f)?0:4)+(f.kind==='Constructor call'?0:f.kind==='Import'?2:1)}
+let catalogue=null;
+function renderCatalogue(){const target=$('entries');target.replaceChildren();const query=$('lookup').value.trim().toLowerCase();let count=0;
+for(const [name,entry] of Object.entries(catalogue||{}).sort(([a],[b])=>a.localeCompare(b))){if(!(name+' '+entry.status).toLowerCase().includes(query))continue;count++;const row=n('article','');row.append(n('strong',name),n('small',entry.status),n('p',entry.rule));for(const [title,url] of [['Family definition',entry.definition],[entry.assessmentLabel,entry.assessment]]){const a=n('a',title+' ↗');a.href=url;a.target='_blank';a.rel='noreferrer';row.append(a)}target.append(row)}if(!count)target.textContent='No matching algorithm.'}
+$('browse').onclick=async()=>{$('library').showModal();$('lookup').focus();if(!catalogue){$('entries').textContent='Loading catalogue…';try{const response=await fetch('/catalogue.json');if(!response.ok)throw Error();catalogue=await response.json()}catch{$('entries').textContent='Catalogue unavailable.';return}}renderCatalogue()};$('closeLibrary').onclick=()=>$('library').close();$('lookup').oninput=renderCatalogue;
+const kind={get value(){return document.querySelector('#sourceChoices input:checked').value}},single=$('single'),snippet=$('snippet');
+function authFields(){const remote=['github','gitlab'].includes(kind.value),needs=remote&&$('access').value==='token';$('authbox').hidden=!remote;$('tokenbox').hidden=!needs;$('repotoken').required=needs;if(!needs)$('repotoken').value=''}$('access').onchange=authFields;
+let lookup=0, searchTimer;
+async function listPaths(){
+  const ticket=++lookup;
+  const results=$('pathResults'), status=$('pathStatus');
+  results.replaceChildren();
+  status.textContent='Searching…';
+  try{
+    const response=await fetch('/api/local-paths?q='+encodeURIComponent($('pathQuery').value));
+    if(!response.ok)throw Error();
+    const page=await response.json();
+    if(ticket!==lookup)return;
+    status.textContent=page.more?'First 100 matches. Narrow your search.':page.items.length?'Choose a file or folder.':'No matches.';
+    for(const item of page.items){
+      const button=n('button',(item.folder?'Folder · ':'File · ')+item.path);
+      button.type='button';
+      button.onclick=()=>{single.value=item.path;$('localPicker').open=false;single.focus()};
+      results.append(button);
+    }
+  }catch{if(ticket===lookup)status.textContent='Could not load paths. You can still type a path.'}
+}
+$('pathQuery').oninput=()=>{lookup++;$('pathResults').replaceChildren();clearTimeout(searchTimer);searchTimer=setTimeout(listPaths,150)};
+$('pathQuery').onkeydown=e=>{if(e.key==='Enter')e.preventDefault()};
+$('localPicker').ontoggle=()=>{if($('localPicker').open){listPaths();$('pathQuery').focus()}};
+$('sourceChoices').onchange=()=>{$('localPicker').hidden=kind.value!=='path';$('localPicker').open=false;authFields();const paste=kind.value==='code';$('pastebox').hidden=!paste;$('singlelabel').hidden=paste;single.required=!paste;snippet.required=paste;single.value='';$('inputlabel').textContent=kind.value==='path'?'Path inside selected repository':kind.value==='gitlab'?'GitLab repository URL':'GitHub repository URL';single.placeholder=kind.value==='path'?'.':kind.value==='gitlab'?'https://gitlab.com/group/project':'https://github.com/google/uuid';$('scanmsg').textContent=''};
+$('newscan').onsubmit=async event=>{event.preventDefault();$('startscan').disabled=true;$('scanmsg').textContent='Scanning in an isolated container…';try{const response=await fetch('/scan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('projectName').value,kind:['github','gitlab'].includes(kind.value)?'url':kind.value,value:kind.value==='code'?snippet.value:single.value.trim(),access:$('access').value,token:$('repotoken').value,filename:$('filename').value})});const result=await response.json();if(!response.ok)throw Error(result.error);$('filterProjects').value='';await showProjects();$('repotoken').value='';$('scanmsg').textContent='Project created. Open it above to view findings.';$('startscan').disabled=false;const link=document.querySelector('#projectList a[href="'+result.url+'"]');link?.focus()}catch(error){$('scanmsg').textContent=error.message;$('startscan').disabled=false}};
+function displayFlows(){
+ const info=data.sourceFlow;if(!info)return;
+ $('flowPanel').hidden=false;
+ const limits=Object.entries(info.java.limits).map(([k,v])=>k+' ('+v+')').join(', ');
+ $('flowCoverage').textContent=info.flows.length+' source paths · '+info.flows.filter(f=>f.alert).length+' trace alerts · Java parsed '+info.java.parsed+'/'+info.java.files+' · Python files '+info.python.files+' ('+info.python.skipped.length+' skipped)'+(limits?' · '+limits:'')+(data.reviewCoverage?' · Saved source lines for '+data.reviewCoverage.filesWithSavedLines+'/'+data.files+' inspected files'+(data.reviewCoverage.storedLines!=null?' · '+data.reviewCoverage.storedLines+'/'+data.supportedSourceLines+' lines retained before finding excerpts':''):'');
+ const q=$('flowFilter').value.toLowerCase(), rows=$('flowRows');rows.replaceChildren();
+ const matches=info.flows.filter(f=>(!$('flowAlerts').checked||f.alert)&&(f.operation+' '+f.result+' '+f.steps.map(s=>s.path).join(' ')).toLowerCase().includes(q));
+ for(const f of matches.slice(0,60)){
+   const end=f.steps[f.steps.length-1], d=n('details','');
+   d.append(n('summary',(f.alert?f.alert+' · ':'')+f.result+' · '+f.operation+' · '+end.path+':'+end.line));
+   d.ontoggle=()=>{if(!d.open||d.children.length>1)return;const ol=n('ol','');
+     for(const [i,step] of f.steps.entries()){const key=step.path+':'+step.line;const next=f.steps[i+1];if(next&&next.path===step.path&&next.line===step.line)continue;
+       const li=n('li',key+' · '+step.role);li.append(n('pre',step.text));ol.append(li)}
+     d.append(ol)};
+   rows.append(d);
+ }
+ if(!matches.length)rows.append(n('p','No matching source paths.'));
+ if(matches.length>60)rows.append(n('small','Showing 60 of '+matches.length+' paths. Filter to narrow the list.'));
+}
+$('flowFilter').oninput=displayFlows;$('flowAlerts').onchange=displayFlows;
+async function load(){const response=await fetch('inventory');data=await response.json();if(!response.ok){$('repo').textContent=data.error;return}document.querySelector('#projectReview h1').textContent=data.project?.name||'Example project';displayFlows();data.findings.sort((a,b)=>rank(a)-rank(b));$('repo').textContent=(data.github||data.repo)+(data.revision?'  /  '+data.revision.slice(0,8):'');for(const [v,k] of [[data.files,'Files inspected'],[new Set(data.findings.filter(f=>f.algorithm!=='Unresolved').map(f=>f.algorithm)).size,'Algorithms'],[data.gaps.length,'Skipped']]){const c=n('div','');c.append(n('strong',v),n('span',k));$('numbers').append(c)}const groups=new Map;for(const f of data.findings)groups.set(f.status,(groups.get(f.status)||0)+1);let i=0;for(const [status,count] of groups){$('status').append(new Option(status,status));const bar=n('i','');bar.style.flex=count;bar.style.background=colors[i++%colors.length];$('meter').append(bar)}$('coverage').textContent='Scan coverage · '+data.catalogue+' catalogue entries · '+data.gaps.length+' skipped';for(const g of data.gaps)$('gaps').append(n('li',g.path+' — '+g.reason));for(const [fmt,label] of Object.entries({json:'Evidence JSON',cbom:'CycloneDX CBOM',malaysia:'Malaysia CSV',eu:'Europe CSV','nacsa-cbom':'NACSA Table 2 · draft CSV'})){const a=n('a',label);a.href='export/'+fmt;a.download='atlas-'+fmt+(['eu','malaysia','nacsa-cbom'].includes(fmt)?'.csv':'.json');$('downloads').append(a)}select(data.findings[0])}
+let savedProjects=[];
+function renderLibrary(){
+ const list=$('projectList'), query=$('filterProjects').value.trim().toLowerCase();
+ const projects=savedProjects.filter(project=>project.name.toLowerCase().includes(query));
+ const sort=$('projectOrder').value;
+ projects.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):sort==='count'?b.count-a.count:Date.parse(b.created)-Date.parse(a.created));
+ $('libraryCount').textContent=query?projects.length+' / '+savedProjects.length:savedProjects.length;
+ list.replaceChildren();
+ for(const project of projects){
+   const row=n('div','');row.className='libraryItem';
+   const link=n('a',project.name);link.href='/s/'+project.id+'/';
+   const time=n('time',new Date(project.created).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}));
+   time.dateTime=project.created;
+   row.append(link,time,n('span',project.count+' finding'+(project.count===1?'':'s')));list.append(row);
+ }
+ if(!projects.length)list.append(n('p',query?'No projects match your search.':'Your library is empty. Choose New scan to add your first project.'));
+}
+async function showProjects(){
+ const response=await fetch('/api/projects');
+ if(!response.ok)throw Error('Project list unavailable');
+ savedProjects=await response.json();renderLibrary();
+}
+$('projectOrder').onchange=renderLibrary;
+$('createProject').onclick=()=>{$('scanPanel').hidden=false;$('projectName').focus();$('scanPanel').scrollIntoView({block:'start'})};
+$('closeScan').onclick=()=>{$('scanPanel').hidden=true;$('createProject').focus()};
+const views=[['overview','Overview'],['findings','Findings'],['threats','Threat graph'],['traces','Source traces'],['review','AI review'],['resources','Exports & coverage']];
+function switchView(id){
+ if(!views.some(([key])=>key===id))id='overview';
+ for(const [key] of views){
+  $('page-'+key).hidden=key!==id;
+  const button=$('nav-'+key);
+  if(key===id)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
+ }
+ if(id==='threats')$('threatPanel').open=true;
+ if(id==='review')$('projectAI').open=true;
+}
+function goView(id){
+ if(location.hash==='#'+id)switchView(id);else location.hash=id;
+}
+function mountViews(){
+ const container=$('projectFindings'),nav=n('nav','');
+ nav.className='atlasNav';nav.setAttribute('aria-label','Project views');
+ const groups={findings:[container.querySelector('.workspace')],threats:[$('threatPanel')],traces:[$('flowPanel')],review:[$('projectAI')],resources:[$('coverage').parentElement,$('browse').closest('section'),$('exports')]};
+ container.prepend(nav);
+ for(const [key,label] of views){
+  const button=n('button',label);button.id='nav-'+key;button.onclick=()=>goView(key);nav.append(button);
+  const page=n('div','');page.id='page-'+key;page.className='atlasPage';container.append(page);
+  if(groups[key])page.append(...groups[key]);
+ }
+ $('page-overview').innerHTML='<div class="dashboardGrid"><section class="overviewCard"><h2>PQC exposure</h2><div class="overviewStat" id="exposureTotal">…</div><p id="exposureDetail" class="quiet" role="status">Loading saved assessments…</p><ul id="sourceSamples" aria-label="Source files with PQC exposure"></ul><button class="overviewLink" id="openExposure">Explore threat graph →</button></section><section><h2>Static findings</h2><p id="findingSummary" class="quiet"></p><div class="distBar" id="distribution"></div><div id="assessmentList" class="overviewList"></div></section></div>';
+ $('openExposure').onclick=()=>goView('threats');
+ window.addEventListener('hashchange',()=>switchView(location.hash.slice(1)));
+ switchView(location.hash.slice(1));
+}
+async function overview(){
+ const findings=data.findings,counts=new Map();
+ findings.forEach(f=>counts.set(f.status,(counts.get(f.status)||0)+1));
+ $('findingSummary').textContent=findings.length+' source matches · select an assessment to inspect its evidence';
+ const palette=['#eea668','#7bcdda','#ba9ae9','#72dca5','#a7b3bb'];
+ [...counts].sort((a,b)=>b[1]-a[1]).forEach(([label,total],index)=>{
+  const color=palette[index%palette.length],bar=n('span','');bar.style.flex=total;bar.style.background=color;$('distribution').append(bar);
+  const button=n('button','');button.style.setProperty('--swatch',color);button.append(n('span',label),n('strong',String(total)));
+  button.onclick=()=>{$('search').value='';$('status').value=label;$('status').dispatchEvent(new Event('change'));goView('findings')};$('assessmentList').append(button);
+ });
+ try{
+  const res=await fetch('threat-model');if(!res.ok)throw Error();
+  const graph=await res.json(),assessed=graph.pqc||[];
+  const exposed=assessed.flatMap(s=>s.operations.filter(o=>o.assessment==='exposed'));
+  const queue=document.createElement('section');
+  queue.append(n('h2','Migration worklist'));
+  if (!exposed.length) queue.append(n('p',assessed.length?'No exposed operations in the assessed sections. Check coverage before closing review.':'Start with a section in Threat graph. Reviewed exposures will appear here.'));
+  for(const operation of exposed){
+    const item=n('details',''), first=operation.evidence[0];
+    item.append(n('summary',(operation.algorithm||'Unresolved algorithm')+' · '+(first?first.path+':'+first.line:'Review evidence')));
+    for(const site of operation.evidence)item.append(n('p',site.path+':'+site.line));
+    item.append(n('p',operation.use),n('p',operation.condition));
+    item.append(n('p','Confirm the active provider and dependent consumers. Test the replacement with each consumer, including fallback and rollback, then rescan this path.'));
+    queue.append(item);
+  }
+  $('sourceSamples').parentElement.append(queue);
+  const paths=[...new Set(exposed.flatMap(o=>o.evidence.map(e=>e.path)))].sort();
+  for(const path of paths.slice(0,3)){
+   const item=n('li',''),button=n('button',path.split('/').pop()+' ↗');
+   button.title=path;
+   button.onclick=()=>{$('threatSearch').value=path;goView('threats');renderThreatGraph()};
+   item.append(button);$('sourceSamples').append(item);
+  }
+  $('exposureTotal').textContent=assessed.length?exposed.length:'Unassessed';
+  $('exposureDetail').textContent=assessed.length?'Exposure findings across '+assessed.length+' assessed sections. '+new Set(exposed.flatMap(o=>o.evidence.map(e=>e.path))).size+' source files cited.':'Open the threat graph to model workflows and assess their quantum exposure.';
+ }catch{$('exposureTotal').textContent='Unavailable';$('exposureDetail').textContent='Saved assessments could not be loaded.'}
+}
+
+$('filterProjects').oninput=renderLibrary;
+$('projectList').addEventListener('click',event=>{
+ const link=event.target.closest('a');
+ if(!link||!provider||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();history.pushState(null,'',link.href);
+ $('projectHome').hidden=true;openProject();window.scrollTo(0,0);
+ window.addEventListener('popstate',()=>{if(location.pathname==='/')location.reload()});
+});
+if(location.pathname==='/'){
+  $('projectHome').hidden=false;
+  showProjects().catch(error=>$('projectList').textContent=error.message);
+}else openProject();
+function openProject(){
+  $('projectReview').hidden=false;$('projectFindings').hidden=false;
+  mountViews();load().then(overview).catch(()=>$('repo').textContent='Inventory unavailable');}
+</script></html>

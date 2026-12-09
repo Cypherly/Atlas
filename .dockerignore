@@ -1,0 +1,9 @@
+*
+!*.py
+!atlas-go-index
+!sandbox/
+sandbox/*
+!sandbox/worker.py
+!parser_vendor/
+!parser_vendor/**
+**/__pycache__/

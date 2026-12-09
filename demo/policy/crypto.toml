@@ -1,0 +1,11 @@
+# Fictional migration policy. Configuration intent only.
+[release]
+current = "Ed25519"
+candidate = "ML-DSA-65"
+
+[transport]
+candidate = "ML-KEM-768"
+
+[archives]
+cipher = "AES-256-GCM"
+integrity = "SHA3-256"
