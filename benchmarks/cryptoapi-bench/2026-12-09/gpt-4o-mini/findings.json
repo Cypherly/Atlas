@@ -1,0 +1,3926 @@
+[
+  {
+    "index": 0,
+    "summary": "Usage of DES encryption, which is considered insecure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 22
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 1,
+    "summary": "Use of ECB mode for DES, which is vulnerable to several attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 2,
+    "summary": "No explicit validation to ensure the algorithm passed is secure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 3,
+    "summary": "Key length and specification for DES is not validated.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 4,
+    "summary": "Lack of exception handling that could expose sensitive information.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 5,
+    "summary": "Potential for untrusted input affecting key and algorithm selection.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 6,
+    "summary": "Dynamic cipher algorithm selection from untrusted source.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase10.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase10.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 7,
+    "summary": "Use of an insecure symmetric cipher algorithm (IDEA) for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase10.java",
+        "line": 11
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 8,
+    "summary": "Potential exposure to quantum attacks due to insecure classical algorithm.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase10.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 9,
+    "summary": "Lack of proper cryptographic key management practices.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase10.java",
+        "line": 16
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 10,
+    "summary": "Weak algorithm selection allowing DES in ECB mode, which is not secure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase11.java",
+        "line": 24
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase11.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 11,
+    "summary": "Weak algorithm selection with Blowfish that lacks explicit validation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase12.java",
+        "line": 23
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase12.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 12,
+    "summary": "Use of RC4, which is known to be cryptographically broken.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase13.java",
+        "line": 24
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase13.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 13,
+    "summary": "Weak algorithm selection using RC2, which is considered weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase14.java",
+        "line": 24
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase14.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 14,
+    "summary": "Weak transport configuration using Blowfish encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase2.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase2.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 15,
+    "summary": "Weak transport configuration using RC4 encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase3.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase3.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 16,
+    "summary": "Weak transport configuration using RC2 encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase4.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase4.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 17,
+    "summary": "Reliance on user input for algorithm selection poses security risks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase2.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase2.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 18,
+    "summary": "Reliance on user input for algorithm selection poses security risks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase3.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 19,
+    "summary": "Reliance on user input for algorithm selection poses security risks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase4.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase4.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 20,
+    "summary": "DES used with ECB mode is vulnerable due to known weaknesses in the block cipher mode.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase5.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase5.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 21,
+    "summary": "Blowfish cipher is used, but without secure parameters or mode, creating vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase6.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase6.java",
+        "line": 15
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 22,
+    "summary": "RC4 cipher is utilized, known for its insecurity in various contexts.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase7.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase7.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 23,
+    "summary": "RC2 cipher implementation poses security risks due to its outdated status.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase8.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase8.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 24,
+    "summary": "Lack of additional security measures in initialization, such as IV for ECB mode.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase5.java",
+        "line": 23
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 25,
+    "summary": "Dynamic configuration of crypto parameters could lead to potential misuse or conflicts.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase5.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase5.java",
+        "line": 22
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 26,
+    "summary": "Weakness in using raw algorithm names without validation increases risk.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase6.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase6.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 27,
+    "summary": "Usage of key generation and cipher initialization with a potentially weak algorithm (IDEA)",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase9.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABICase9.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 28,
+    "summary": "Potential for cryptographic operation with an unverified algorithm name in BrokenCryptoABMC1",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 29,
+    "summary": "Risk of cryptographic vulnerability due to the use of user-defined algorithm in BrokenCryptoABMC2",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC2.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC2.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 30,
+    "summary": "Encryption process susceptible to weak algorithm implementation in BrokenCryptoABMC3",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC3.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC3.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 31,
+    "summary": "Unsupported algorithm name leading to a possible weak cipher implementation",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 32,
+    "summary": "User-specified algorithms may reflect on security vulnerability due to lack of validation",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC3.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 33,
+    "summary": "The specific handling of algorithms other than IDEA is unknown and may lead to improper security assertions",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC2.java",
+        "line": 11
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 34,
+    "summary": "Dynamic algorithm selection for key generation can lead to weak algorithm usage.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC4.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC4.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 35,
+    "summary": "Absence of validation on the 'crypto' parameter may allow the use of weak or insecure algorithms.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC4.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 36,
+    "summary": "The source does not specify which algorithms are considered safe or recommended.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC4.java",
+        "line": 12
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 37,
+    "summary": "The 'crypto' input could potentially include unsupported or deprecated algorithms.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC4.java",
+        "line": 12
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 38,
+    "summary": "Usage of dynamic crypto algorithms can lead to vulnerability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC5.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC5.java",
+        "line": 14
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 39,
+    "summary": "No validation or restriction on the 'crypto' parameter.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC5.java",
+        "line": 11
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 40,
+    "summary": "Potentially weak key generation due to unpredictable algorithm selection.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC5.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 41,
+    "summary": "Cipher initialization without additional context can lead to vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMC5.java",
+        "line": 15
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 42,
+    "summary": "Use of weak DES encryption algorithm in the code.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 43,
+    "summary": "Potential padding attack on the use of PKCS5Padding with DES.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 44,
+    "summary": "Lack of secure key management as the key is hardcoded.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 45,
+    "summary": "The code involves a call to a cryptographic operation using Blowfish, which is considered weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase2.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase2.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 46,
+    "summary": "Usage of RC4 for encryption, which is known to have multiple vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase3.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 47,
+    "summary": "Usage of RC2 for encryption, which is also recognized as weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase4.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase4.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 48,
+    "summary": "Usage of IDEA for encryption, which is not considered secure by contemporary standards.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase5.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABMCCase5.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 49,
+    "summary": "Potential vulnerabilities in AES with CBC mode using PKCS5Padding.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase1.java",
+        "line": 18
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 50,
+    "summary": "Usage of weak cipher algorithms for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase2.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase2.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase2.java",
+        "line": 17
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 51,
+    "summary": "Usage of weak cipher algorithms for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase3.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase3.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase3.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 52,
+    "summary": "Usage of weak cipher algorithms for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase4.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase4.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase4.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 53,
+    "summary": "Usage of weak cipher algorithms for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase5.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase5.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABPSCase5.java",
+        "line": 17
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 54,
+    "summary": "The implementation uses DES in ECB mode, which is insecure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase1.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 55,
+    "summary": "The implementation uses Blowfish without considering strong key management.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase2.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase2.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 56,
+    "summary": "The implementation uses RC4 which is known to be insecure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase3.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 57,
+    "summary": "The implementation uses RC2 which is considered weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase4.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase4.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 58,
+    "summary": "Usage of IDEA algorithm for encryption which is considered weak and vulnerable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase5.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoABSCase5.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 59,
+    "summary": "The use of DES in ECB mode poses known vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase1.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 60,
+    "summary": "The use of Blowfish without specifying padding mode could lead to vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase2.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase2.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 61,
+    "summary": "Usage of RC4 for encryption, which has known vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase3.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase3.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 62,
+    "summary": "Use of RC2 for encryption, which is considered weak and should not be used.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase4.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase4.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase4.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 63,
+    "summary": "Use of IDEA for encryption, which is outdated and may not be secure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase5.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase5.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoBBCase5.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 64,
+    "summary": "Use of AES with CBC and PKCS5 padding, which is considered secure, but correctness relies on key management.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoCorrected.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoCorrected.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokencrypto/BrokenCryptoCorrected.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 65,
+    "summary": "Use of SHA-1 for hashing, which is considered weak against collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 66,
+    "summary": "Usage of MD5 hash algorithm which is considered weak and vulnerable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase10.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase10.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 67,
+    "summary": "Usage of MD4 hash algorithm which is considered weak and vulnerable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase11.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase11.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 68,
+    "summary": "Usage of MD2 hash algorithm which is considered weak and vulnerable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase12.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase12.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 69,
+    "summary": "Repeated usage of MD5 hash algorithm which is considered weak and vulnerable in another code segment.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase2.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase2.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 70,
+    "summary": "Use of MD4 which is considered insecure and susceptible to attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase3.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase3.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 71,
+    "summary": "Use of MD2 which is also considered insecure and susceptible to attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase4.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase4.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 72,
+    "summary": "Use of SHA1 which is considered weak and vulnerable to collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase5.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase5.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 73,
+    "summary": "Use of MD5 which is widely regarded as broken and insecure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase6.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase6.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 74,
+    "summary": "The source contains undefined behavior regarding the initialization of the crypto variable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase5.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase5.java",
+        "line": 21
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 75,
+    "summary": "The source contains undefined behavior regarding the initialization of the crypto variable in another instance.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase6.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase6.java",
+        "line": 21
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 76,
+    "summary": "Usage of weak hashing algorithm MD4 in hash generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase7.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 77,
+    "summary": "Usage of weak hashing algorithm MD2 in hash generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase8.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 78,
+    "summary": "Use of SHA1 in hash generation, which is considered weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase9.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 79,
+    "summary": "Dynamic selection of hash algorithms makes it prone to misuse.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 80,
+    "summary": "Possible exposure to weak algorithms due to hardcoded values.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase7.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABICase8.java",
+        "line": 7
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 81,
+    "summary": "The code allows for dynamic selection of hash algorithms via the 'crypto' parameter to MessageDigest.getInstance(), which can lead to the use of weak or deprecated hash algorithms.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 82,
+    "summary": "User input is directly passed to the hashing function, creating a risk of using insecure or non-standard algorithms if proper validation is not implemented.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 83,
+    "summary": "The MessageDigest class is being used, which has known weaknesses in certain settings and is susceptible to hash collision attacks if weak algorithms are selected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 84,
+    "summary": "The actual values of 'crypto' may not be restricted to safe or standardized hash algorithms; further validation mechanism is needed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 85,
+    "summary": "No specific input validation checks are performed on the 'crypto' parameter, leaving it open to a variety of unsafe hash algorithm requests.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 7
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 86,
+    "summary": "The output of the digest is printed directly, which may expose sensitive data if not handled properly.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC2.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 87,
+    "summary": "The method allows for arbitrary cryptographic algorithm names to be used without validation, which can lead to the selection of insecure hashing algorithms.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC3.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 88,
+    "summary": "Usage of MessageDigest with potentially user-controlled algorithm name.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC4.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC4.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 89,
+    "summary": "Potential exposure to weak hash functions based on input algorithm.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC4.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 90,
+    "summary": "Impact of untrusted input on cryptographic integrity remains undetermined.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMC4.java",
+        "line": 7
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 91,
+    "summary": "Usage of SHA1, which is considered weak against current cryptographic standards.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 92,
+    "summary": "Potential for adversarial attacks due to the weak hashing algorithm in use.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 93,
+    "summary": "The implementation of 'go' in 'BrokenHashABMC1' is unknown, which may include further vulnerabilities or misconfigurations.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 94,
+    "summary": "Usage of weak hash function MD5 detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase2.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 95,
+    "summary": "Usage of weak hash function MD4 detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase3.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 96,
+    "summary": "Usage of weak hash function MD2 detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABMCCase4.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 97,
+    "summary": "Usage of SHA-1, which is weak against collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABPSCase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 98,
+    "summary": "SHA-256 is conditionally applied but might expose to risks without validation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABPSCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 99,
+    "summary": "Use of MD5 for hashing, which is considered broken due to collision vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABPSCase2.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 100,
+    "summary": "Use of MD4 for hashing, which is also considered broken due to collision vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABPSCase3.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 101,
+    "summary": "Use of MD2 for hashing, which is considered broken and insecure.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABPSCase4.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 102,
+    "summary": "Use of SHA-1 for hashing within a custom implementation, which is now deprecated due to vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase1.java",
+        "line": 29
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 103,
+    "summary": "Potential security flaws in custom Cryptographic implementation due to lack of evidence for proper key management and algorithm implementation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase1.java",
+        "line": 13
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 104,
+    "summary": "The use of the MD5 hashing algorithm which is known to be vulnerable to collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase2.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase2.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 105,
+    "summary": "The use of the MD4 hashing algorithm which also has vulnerabilities to collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase3.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase3.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 106,
+    "summary": "The use of the MD2 hashing algorithm, recognized to have significant security flaws.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase4.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashABSCase4.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 107,
+    "summary": "The use of the SHA-1 hashing algorithm which is known to be weak and vulnerable to collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 108,
+    "summary": "Use of MD5 hash function, which is considered broken and vulnerable to hash collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase2.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase2.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 109,
+    "summary": "Use of MD4 hash function, which is considered broken and vulnerable to hash collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase3.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase3.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 110,
+    "summary": "Use of MD2 hash function, which is considered broken and vulnerable to hash collision attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase4.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashBBCase4.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 111,
+    "summary": "Use of SHA-256 hash function, which is currently considered secure for data integrity applications.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashCorrected.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenhash/BrokenHashCorrected.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 112,
+    "summary": "Insecure HMAC algorithm used (HmacMD5) which is known to be weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacBBCase1.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacBBCase1.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 113,
+    "summary": "Insecure HMAC algorithm used (HmacSHA1) which is known to have vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacBBCase2.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacBBCase2.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 114,
+    "summary": "MAC generation uses HmacSHA256, which is more secure but is dependent on the strength of the key.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacCorrected.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/brokenmac/BrokenMacCorrected.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 115,
+    "summary": "Key is derived from a potentially weak or insecure source (random integer stream).",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABHCase1.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABHCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 116,
+    "summary": "The AES key is derived from non-secure random data.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABICase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 117,
+    "summary": "The AES key is statically defined and predictable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABICase2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 118,
+    "summary": "The AES key in method2 is derived from non-secure random data.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABICase3.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 119,
+    "summary": "The input key in method go can be controlled by an attacker, leading to potential misuse.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABMC1.java",
+        "line": 7
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 120,
+    "summary": "Insecure random key generation in ABMC1 case.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABMCCase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 121,
+    "summary": "Potential key exposure by using unverified or insecure keys.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABSCase1.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABSCase1.java",
+        "line": 21
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 122,
+    "summary": "Cipher initialized without confirmed key strength validation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringBBCase1.java",
+        "line": 23
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 123,
+    "summary": "Strengthened key management by using secure random bytes for encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringCorrected.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 124,
+    "summary": "Key retrieval method exposes potential security risks if properties are not secured.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABSCase1.java",
+        "line": 33
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 125,
+    "summary": "Ciphertext exposure if intercepted.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringBBCase1.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 126,
+    "summary": "Potential exposure of encryption method in code.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringBBCase1.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 127,
+    "summary": "Use of weak key length of 16 bytes in method1.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABSCase1.java",
+        "line": 53
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 128,
+    "summary": "AES encryption method potentially at risk of quantum vulnerability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringBBCase1.java",
+        "line": 22
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 129,
+    "summary": "Use of insecure method to obtain initial keys may expose key material.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABMCCase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 130,
+    "summary": "Fallback mechanism exposes risk of default key reuse.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringABSCase1.java",
+        "line": 49
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 131,
+    "summary": "Key generation methods could lead to duplication or reuse of keys.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/credentialinstring/CredentialInStringBBCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 132,
+    "summary": "Certificate validation bypass for clients and servers.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase1.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase1.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 133,
+    "summary": "Certificate validation bypass for clients and servers.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase2.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase2.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 134,
+    "summary": "Certificate validation bypass for clients and servers.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummycertvalidation/DummyCertValidationCase3.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 135,
+    "summary": "Hostname verification bypass.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCase1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 136,
+    "summary": "Hostname verification logic is hardcoded to only allow '192.168.0.10', which can be bypassed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCorrected.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCorrected.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCorrected.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCorrected.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 137,
+    "summary": "AES cipher is used in ECB mode, which is vulnerable to various attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 21
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 138,
+    "summary": "The method accepts a variable crypto string, which may lead to potential misuse if unvalidated input is provided.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 139,
+    "summary": "Usage of the AES algorithm is detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 140,
+    "summary": "The code does not validate the input cipher string leading to possible input-based attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 14
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 141,
+    "summary": "The implementation uses PKCS5Padding, which is a common padding scheme for block ciphers.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase1.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 142,
+    "summary": "Use of ECB mode with AES for encryption",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 143,
+    "summary": "Crypto initialization depends on external state leading to potential vulnerabilities",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 30
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 144,
+    "summary": "SecretKey generated but not securely handled or stored",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 145,
+    "summary": "Assignment of DEFAULT_CRYPTO to CRYPTO is a secure operation",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 21
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 146,
+    "summary": "State transition from CRYPTO to crypto is direct and traceable",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 147,
+    "summary": "Potential threat from man-in-the-middle during Cipher initialization",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 18
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 148,
+    "summary": "Absence of secure key storage or management post-key generation",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase2.java",
+        "line": 16
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 149,
+    "summary": "Weak encryption mode (ECB) is utilized, which is vulnerable to various cryptographic attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 23
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 150,
+    "summary": "The cryptographic key is generated but could potentially be exposed due to the ECB mode's weaknesses.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 151,
+    "summary": "The implementation trusts the provided algorithm string, which can lead to algorithm substitution attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 152,
+    "summary": "Error handling for cryptographic exceptions is not present, which could lead to undetected failures during initialization.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 153,
+    "summary": "The source does not clarify how the string passed to the 'crypto' parameter in method1 is validated or controlled.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABICase3.java",
+        "line": 12
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 154,
+    "summary": "AES Encryption with ECB mode and PKCS5 Padding detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABMCCase1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABMC1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 155,
+    "summary": "AES Encryption with CBC mode and PKCS5 Padding detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABPSCase1.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABPSCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 156,
+    "summary": "AES Encryption with ECB mode and PKCS5 Padding through an indirect method call.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABSCase1.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoABSCase1.java",
+        "line": 35
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 157,
+    "summary": "AES in ECB Mode is being used, which is insecure due to its deterministic nature and vulnerability to various attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoBBCase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoBBCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 158,
+    "summary": "AES in CBC Mode is used, which fixes the ECB mode's weaknesses, but requires IV management for security.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoCorrected.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/ecbcrypto/EcbInSymmCryptoCorrected.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 159,
+    "summary": "HTTP transmission to an unsecured URL indicates potential exposure to man-in-the-middle (MITM) attacks, as there is no encryption in place.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 160,
+    "summary": "Unverified transmission of URLs over HTTP, exposing the application to potential Man-in-the-Middle (MITM) attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABICase3.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 161,
+    "summary": "Unverified transmission of URLs over HTTP in HttpProtocolABMCCase1, also exposing the application to MITM attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMCCase1.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMCCase1.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMCCase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMC1.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMC1.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABMC1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 162,
+    "summary": "In HttpProtocolABPSCase1, the URL is selected based on a runtime choice but still transmits over HTTP, leaving it vulnerable to MITM attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABPSCase1.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABPSCase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABPSCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 163,
+    "summary": "URL transmission is unverified in HttpProtocolABSCase1.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABSCase1.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABSCase1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolABSCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 164,
+    "summary": "HTTP URL used without HTTPS protection in HttpProtocolBBCase1.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolBBCase1.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolBBCase1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 165,
+    "summary": "HTTPS URL used in HttpProtocolCase1Corrected with no issues.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolCase1Corrected.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolCase1Corrected.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 166,
+    "summary": "HTTPS URL used in HttpProtocolCase2Corrected with no issues.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolCase2Corrected.java",
+        "line": 9
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/http/HttpProtocolCase2Corrected.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 167,
+    "summary": "SSLSocket created without proper hostname verification.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/impropersslsocketfactory/ImproperSocketManualHostBBCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 168,
+    "summary": "Use of RSA with insecure key size (1024 bits).",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase1.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase1.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 169,
+    "summary": "Use of RSA with insecure key size (1024 bits) in another implementation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase2.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase2.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase2.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 170,
+    "summary": "Use of RSA with insecure key size (1024 bits) in method calls.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase3.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase3.java",
+        "line": 23
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase3.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 171,
+    "summary": "RSA cryptographic operations detected.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABICase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 172,
+    "summary": "RSA is used for encryption operations.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 173,
+    "summary": "RSA key sizes of 1024 and 2048 bits are utilized, indicating potential vulnerability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMCCase1.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABPSCase1.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 174,
+    "summary": "RSA encryption with 1024-bit key size is considered insecure due to known vulnerabilities against current cryptographic standards.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherBBCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 175,
+    "summary": "The use of SealedObject for encryption may introduce issues in proper management of serialized objects.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 23
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 176,
+    "summary": "Cipher operations for encrypting and decrypting are performed without proper key management considerations.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 26
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 177,
+    "summary": "Key size selection is fixed at runtime and could lead to weak configurations being applied.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABPSCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 178,
+    "summary": "Decrypting messages directly after encryption suggests potential data exposure if key management is weak.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherBBCase1.java",
+        "line": 24
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 179,
+    "summary": "RSA algorithm chosen is susceptible to quantum attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/insecureasymmetriccrypto/InsecureAsymmetricCipherABMC1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 180,
+    "summary": "PBEParameterSpec instantiated with potentially insecure iteration count derived from untrusted Map source.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABHCase1.java",
+        "line": 27
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase1.java",
+        "line": 19
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase2.java",
+        "line": 28
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase3.java",
+        "line": 23
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 181,
+    "summary": "SecureRandom used for salt generation, but its quality depends on implementation specifics.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABHCase1.java",
+        "line": 22
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase2.java",
+        "line": 23
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABICase3.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 182,
+    "summary": "Parameter count for PBE is directly taken from user input or local variable without validation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABMCCase1.java",
+        "line": 6
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABMC1.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 183,
+    "summary": "The count provided can be modified dynamically, leading to potential weaknesses in PBE parameter specification.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABPSCase1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABPSCase1.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 184,
+    "summary": "CryptoPBEIteration1 is instantiated with potentially unvalidated parameters, which may lead to incorrect cryptographic behavior.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABSCase1.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEABSCase1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 185,
+    "summary": "SecureRandom is used to generate cryptographic salt for PBE.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEBBCase1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBEBBCase1.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 186,
+    "summary": "SecureRandom is used to generate cryptographic salt for PBE.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBECorrected.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/pbeiteration/LessThan1000IterationPBECorrected.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 187,
+    "summary": "Predictably constructed byte array may lead to a predictable key for AES.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase1.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 188,
+    "summary": "Key bytes derived from a HashMap can be predictable and expose the key generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABHCase2.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABHCase2.java",
+        "line": 33
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 189,
+    "summary": "Usage of hardcoded encryption key compromises security.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase2.java",
+        "line": 8
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase2.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase2.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 190,
+    "summary": "Key processing and retrieval is based on hardcoded values, making it predictable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase3.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase3.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABICase3.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 191,
+    "summary": "Key is copied and used to create SecretKeySpec which may lead to improper key usage.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABMC1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABMC1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 192,
+    "summary": "Main method invokes cryptographic function with hardcoded key which is a security risk.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABMCCase1.java",
+        "line": 6
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABMCCase1.java",
+        "line": 7
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 193,
+    "summary": "Predictable AES key generation using a default key as a fallback when SecureRandom fails.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABPSCase1.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 194,
+    "summary": "System property retrieval for encryption key without validation poses a security risk.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyABSCase1.java",
+        "line": 33
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 195,
+    "summary": "Secure random AES key generation is utilized, but the randomness of the key may not be guaranteed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablecryptographickey/PredictableCryptographicKeyCorrected.java",
+        "line": 21
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 196,
+    "summary": "KeyStore loaded with a password directly derived from a potentially predictable or weak source.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABHCase1.java",
+        "line": 26
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 197,
+    "summary": "KeyStore loaded with a password directly derived from a hardcoded string.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABICase1.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 198,
+    "summary": "KeyStore loaded with a password fetched from a predictable collection of values.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABHCase2.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 199,
+    "summary": "KeyStore loaded with a password from a static variable initialized with a hardcoded value.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABICase2.java",
+        "line": 33
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 200,
+    "summary": "The code uses a hardcoded predictable password 'changeit' for loading the KeyStore.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABICase3.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABICase3.java",
+        "line": 27
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 201,
+    "summary": "Another class also uses the hardcoded predictable password 'changeit' for loading the KeyStore.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABMC1.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 202,
+    "summary": "In the third class, a dynamic key selection with SecureRandom is used, which may lead to inadequate password security.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABPSCase1.java",
+        "line": 28
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 203,
+    "summary": "Use of predictable password for KeyStore loading.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABSCase1.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABSCase1.java",
+        "line": 34
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 204,
+    "summary": "Loading KeyStore with hardcoded password 'changeit'.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordBBCase1.java",
+        "line": 22
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordBBCase1.java",
+        "line": 23
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 205,
+    "summary": "Unclear password generation method for KeyStore loading.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordCorrected.java",
+        "line": 26
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 206,
+    "summary": "Generation of predictable key input for cryptographic key storage.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABHCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 207,
+    "summary": "Derivation of cryptographic key using a hard-coded password literal.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 208,
+    "summary": "Another instance of key derivation from a hard-coded password literal.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase3.java",
+        "line": 13
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase3.java",
+        "line": 28
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 209,
+    "summary": "The salt used for key derivation is generated using SecureRandom, which is appropriate for entropy.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 18
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase3.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 210,
+    "summary": "Potential vulnerability due to reuse of password derivation parameters (iteration count and key length).",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase3.java",
+        "line": 26
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 211,
+    "summary": "Both classes use a PBEKeySpec constructor, indicating the use of PBKDF2 for key derivation which is not explicitly mentioned.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 22
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase3.java",
+        "line": 28
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 212,
+    "summary": "Usage of PBEParameterSpec is declared but never utilized, indicating a potential oversight or incomplete implementation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 4
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABICase1.java",
+        "line": 9
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 213,
+    "summary": "Presence of hardcoded password literals which can lead to predictable password generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABMCCase1.java",
+        "line": 6
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABMCCase1.java",
+        "line": 7
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABMC1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABMC1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 214,
+    "summary": "Weakness due to low-entropy default password being generated for PBE operations.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABPSCase1.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABPSCase1.java",
+        "line": 27
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 215,
+    "summary": "Use of potentially insecure randomness when generating salts may weaken security.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABSCase1.java",
+        "line": 12
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordABSCase1.java",
+        "line": 34
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 216,
+    "summary": "Static password 'saagar' is used for key derivation in PBEKeySpec.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordBBCase1.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordBBCase1.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 217,
+    "summary": "Static password 's' is used for key derivation in PBEKeySpec.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordBBCase2.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordBBCase2.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 218,
+    "summary": "Redacted password passed to PBEKeySpec may be predictable before sanitization.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordCorrected.java",
+        "line": 16
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordCorrected.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 219,
+    "summary": "SecureRandom seeded with predictable byte array derived from map values.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABHCase2.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 220,
+    "summary": "SecureRandom initialized with a predictable byte seed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABHCase4.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 221,
+    "summary": "Use of SecureRandom setSeed method with a user-defined seed, leading to potential predictability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase1.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 222,
+    "summary": "SecureRandom initialized with a user-defined byte seed, leading to predictability concerns.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase2.java",
+        "line": 12
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 223,
+    "summary": "SecureRandom setSeed method used with a byte array from a shared state, creating possibility of predictability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase3.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 224,
+    "summary": "SecureRandom initialized with a predictable constant seed may expose to predictable randomness.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase4.java",
+        "line": 24
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 225,
+    "summary": "SecureRandom initialized with user-controlled byte array may expose to a predictable seed attack.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase5.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 226,
+    "summary": "SecureRandom initialized with user-controlled byte may expose to a predictable randomness.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABICase6.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 227,
+    "summary": "SecureRandom initialized with user-defined seed byte array may expose to predictable randomness.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABMC1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 228,
+    "summary": "The SecureRandom instance in PredictableSeedsABMC2 is seeded with a predictable byte value, which compromises randomness.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABMC2.java",
+        "line": 6
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABMC2.java",
+        "line": 7
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 229,
+    "summary": "The implementation in PredictableSeedsABPSCase1 uses a choice-based seed that may cause predictability in random generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABPSCase1.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABPSCase1.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 230,
+    "summary": "Predictable seed usage in SecureRandom initialization could lead to predictable output.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABPSCase2.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABPSCase2.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 231,
+    "summary": "The SecureRandom instance in PredictableSeedsABSCase1 is initialized with a predictable byte array seed, leading to insecure random number generation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABSCase1.java",
+        "line": 35
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 232,
+    "summary": "SecureRandom instance in PredictableSeedsABSCase2 initialized with predictable byte value.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsABSCase2.java",
+        "line": 31
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 233,
+    "summary": "SecureRandom in PredictableSeedsBBCase1 initialized with predictable byte array seed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsBBCase1.java",
+        "line": 10
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 234,
+    "summary": "Predictable seed used in SecureRandom initialization, creating a predictable RNG.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsBBCase2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 235,
+    "summary": "SecureRandom instance initialized correctly without predictable seed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/predictableseeds/PredictableSeedsCorrected.java",
+        "line": 7
+      }
+    ],
+    "verdict": "dismissed",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 236,
+    "summary": "AES encryption using a static IV, exposing the encryption to certain attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABHCase1.java",
+        "line": 23
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 237,
+    "summary": "AES encryption using a dynamically generated IV based on hashmap values, still potentially predictable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABHCase2.java",
+        "line": 33
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 238,
+    "summary": "Cipher operation using CBC mode with static initialization vector, potential IV vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase1.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase1.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 239,
+    "summary": "Cipher operation using CBC mode with static initialization vector, potential IV vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase2.java",
+        "line": 20
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase2.java",
+        "line": 22
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 240,
+    "summary": "Cipher operation using CBC mode with static initialization vector, potential IV vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase3.java",
+        "line": 15
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase3.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 241,
+    "summary": "Cipher operation using CBC mode with static initialization vector, potential IV vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABMC1.java",
+        "line": 17
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABMC1.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 242,
+    "summary": "Static IV derived from static byte array; not securely managed.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABICase2.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 243,
+    "summary": "Usage of AES in CBC mode with PKCS5Padding.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 26
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 244,
+    "summary": "Static IV usage in AES encryption may lead to predictability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABSCase1.java",
+        "line": 35
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABSCase1.java",
+        "line": 36
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 245,
+    "summary": "Static IV used in AES encryption process, leading to potential vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorBBCase1.java",
+        "line": 14
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorBBCase1.java",
+        "line": 20
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 246,
+    "summary": "Potentially insecure key handling as encryption key is generated without proper review.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 13
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 247,
+    "summary": "The IV is derived from static byte data when no alternative is provided, but fallback logic isn't clear.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 32
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 248,
+    "summary": "Unclear policy regarding IV re-use and generation strategy.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 19
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 249,
+    "summary": "Lack of handling for potential exceptions during encryption.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABPSCase1.java",
+        "line": 11
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 250,
+    "summary": "Usage of methods that may alter key context without clear input validation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorABSCase1.java",
+        "line": 18
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 251,
+    "summary": "AES encryption is initialized using a dynamic IV from SecureRandom, which is better than a static IV.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorCorrected.java",
+        "line": 50
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 252,
+    "summary": "PBEParameterSpec is initialized with static salts derived from hardcoded values, which is a security concern due to potential predictability.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABHCase1.java",
+        "line": 25
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 253,
+    "summary": "PBEParameterSpec utilizes hardcoded salt derived from a static map, which should not be relied upon for cryptographic operations.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABICase1.java",
+        "line": 16
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 254,
+    "summary": "Use of a character array for salt in the PBEParameterSpec indicates a lack of secure salt management, exposing potential weaknesses.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABICase2.java",
+        "line": 27
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 255,
+    "summary": "Potential for storing crypto parameters in a mutable structure could lead to future modifications impacting security.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABICase2.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 256,
+    "summary": "The key generation process does not specify key size or security strength and may lead to weak key materials.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorCorrected.java",
+        "line": 39
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 257,
+    "summary": "No verification of generated keys or IVs suggests potential vulnerabilities to replay attacks.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticinitializationvector/StaticInitializationVectorCorrected.java",
+        "line": 50
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 258,
+    "summary": "PBEParameterSpec created with static salt value which could be predictable.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABICase3.java",
+        "line": 18
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 259,
+    "summary": "PBEParameterSpec created with provided salt and count, which may be vulnerable to manipulation.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABMC1.java",
+        "line": 8
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 260,
+    "summary": "PBEParameterSpec constructed using SecureRandom under a condition that could be affected by external factors, leading to potential predictability of salt.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABPSCase1.java",
+        "line": 19
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 261,
+    "summary": "Use of static salt in PBEParameterSpec may lead to vulnerabilities.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABSCase1.java",
+        "line": 10
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsABSCase1.java",
+        "line": 27
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 262,
+    "summary": "Static salt used in key2() may allow predictable salt values for PBEParameterSpec.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsBBCase1.java",
+        "line": 15
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 263,
+    "summary": "Corrected version uses SecureRandom for salt generation, but relies on its entropy.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/staticsalts/StaticSaltsCorrected.java",
+        "line": 17
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 264,
+    "summary": "Use of java.util.Random for salt generation in UntrustedPRNGCase1 leads to weak randomness.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/untrustedprng/UntrustedPRNGCase1.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 265,
+    "summary": "SecureRandom is utilized to generate a cryptographically secure salt, which is a positive practice.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/untrustedprng/UntrustedPRNGCorrected.java",
+        "line": 11
+      },
+      {
+        "path": "src/main/java/org/cryptoapi/bench/untrustedprng/UntrustedPRNGCorrected.java",
+        "line": 14
+      }
+    ],
+    "verdict": "supported",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "index": 266,
+    "summary": "The PBEParameterSpec is initialized but not used within this context, possibly indicating incomplete cryptographic usage.",
+    "source": [
+      {
+        "path": "src/main/java/org/cryptoapi/bench/untrustedprng/UntrustedPRNGCorrected.java",
+        "line": 16
+      }
+    ],
+    "verdict": "uncertain",
+    "model": "gpt-4o-mini"
+  }
+]
