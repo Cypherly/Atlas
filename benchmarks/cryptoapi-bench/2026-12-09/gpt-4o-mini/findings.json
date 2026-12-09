@@ -1977,7 +1977,7 @@
   },
   {
     "index": 136,
-    "summary": "Hostname verification logic is hardcoded to only allow '192.168.0.10', which can be bypassed.",
+    "summary": "Hostname verification logic is hardcoded to only allow '[fixture IP]', which can be bypassed.",
     "source": [
       {
         "path": "src/main/java/org/cryptoapi/bench/dummyhostnameverifier/DummyHostNameVerifierCorrected.java",
@@ -3005,7 +3005,7 @@
   },
   {
     "index": 200,
-    "summary": "The code uses a hardcoded predictable password 'changeit' for loading the KeyStore.",
+    "summary": "The code uses a hardcoded predictable password '[fixture value]' for loading the KeyStore.",
     "source": [
       {
         "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABICase3.java",
@@ -3021,7 +3021,7 @@
   },
   {
     "index": 201,
-    "summary": "Another class also uses the hardcoded predictable password 'changeit' for loading the KeyStore.",
+    "summary": "Another class also uses the hardcoded predictable password '[fixture value]' for loading the KeyStore.",
     "source": [
       {
         "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordABMC1.java",
@@ -3061,7 +3061,7 @@
   },
   {
     "index": 204,
-    "summary": "Loading KeyStore with hardcoded password 'changeit'.",
+    "summary": "Loading KeyStore with hardcoded password '[fixture value]'.",
     "source": [
       {
         "path": "src/main/java/org/cryptoapi/bench/predictablekeystorepassword/PredictableKeyStorePasswordBBCase1.java",
@@ -3253,7 +3253,7 @@
   },
   {
     "index": 216,
-    "summary": "Static password 'saagar' is used for key derivation in PBEKeySpec.",
+    "summary": "Static password '[fixture value]' is used for key derivation in PBEKeySpec.",
     "source": [
       {
         "path": "src/main/java/org/cryptoapi/bench/predictablepbepassword/PredictablePBEPasswordBBCase1.java",

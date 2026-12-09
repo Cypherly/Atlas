@@ -1,0 +1,204 @@
+case,files,expected,vulnerable,grade,matching_claims
+1.1.1,PredictableCryptographicKeyBBCase1.java,Static/Contant Key,True,TP,174
+18.1.1,CredentialInStringBBCase1.java,Credential in String,True,TP,98 107
+18.1.2,CredentialInStringBBCase2.java,Credential in String,True,missing source,
+2.1.1,PredictablePBEPasswordBBCase1.java,Static/Contant password,True,TP,198
+2.1.2,PredictablePBEPasswordBBCase2.java,Static/Constant Password,True,TP,199
+3.1.1,PredictableKeyStorePasswordBBCase1.java,Static/Constant Password,True,TP,187
+4.1.1,DummyHostNameVerifierCase1.java,Dummy Verifier,True,TP,113
+5.1.1,DummyCertValidationCase1.java,Dummy Certificate,True,TP,109
+5.1.2,DummyCertValidationCase2.java,Dummy Certificate,True,TP,111
+5.1.3,DummyCertValidationCase3.java,Dummy Certificate,True,TP,112
+6.1.1,ImproperSocketManualHostBBCase1.java,Socket Hostname w/o verification,True,TP,144
+7.1.1,HttpProtocolBBCase1.java,HTTP,True,TP,138
+9.1.1,PredictableSeedsBBCase1.java,Constant Seed,True,TP,215
+9.1.2,PredictableSeedsBBCase2.java,Constant Seed,True,TP,216
+8.1.1,UntrustedPRNGCase1.java,Usage of Random Method from Library,True,TP,245
+10.1.1,StaticSaltsBBCase1.java,Static/Constant Salt,True,TP,243
+11.1.1,EcbInSymmCryptoBBCase1.java,Usage of ECB,True,TP,128
+12.1.1,StaticInitializationVectorBBCase1.java,Static/Constant IV,True,TP,224
+13.1.1,LessThan1000IterationPBEBBCase1.java,PBE iteration < 1000,True,TP,164
+14.1.1,BrokenCryptoBBCase1.java,DES used,True,TP,48
+14.1.2,BrokenCryptoBBCase2.java,Blowfish used,True,TP,49
+14.1.3,BrokenCryptoBBCase3.java,RC4 used,True,TP,50
+14.1.4,BrokenCryptoBBCase4.java,RC2 used,True,TP,52
+14.1.5,BrokenCryptoBBCase5.java,IDEA used,True,TP,53
+15.1.1,InsecureAsymmetricCipherBBCase1.java,RSA keysize 1024 bits,True,TP,149
+16.1.1,BrokenHashBBCase1.java,SHA1 used,True,TP,85
+16.1.2,BrokenHashBBCase2.java,MD5 used,True,TP,86
+16.1.3,BrokenHashBBCase3.java,MD4 used,True,TP,87
+16.1.4,BrokenHashBBCase4.java,MD2 used,True,TP,88
+17.1.1,BrokenMacBBCase1.java,HmacMD5,True,TP,90
+17.1.2,BrokenMacBBCase2.java,HmacSHA1,True,TP,91
+14.1.6,BrokenCryptoCorrected.java,---,False,TN,
+16.1.5,BrokenHashCorrected,---,False,TN,
+11.1.2,EcbInSymmCryptoCorrected,---,False,TN,
+4.1.2,DummyHostNameVerifierCorrected,---,False,FP,117
+7.1.2,HttpProtocolCase1Corrected,---,False,TN,
+13.1.2,LessThan1000IterationPBECorrected,---,False,TN,
+1.1.2,PredictableCryptographicKeyCorrected,---,False,TN,
+2.1.3,PredictableKeyStorePasswordCorrected,---,False,TN,
+3.1.2,PredictablePBEPasswordCorrected,---,False,TN,
+9.1.3,PredictableSeedsCorrected,---,False,TN,
+12.1.2,StaticInitializationVectorCorrected,---,False,TN,
+10.1.2,StaticSaltsCorrected,---,False,TN,
+8.1.2,UntrustedPRNGCorrected,---,False,TN,
+18.1.3,CredentialInStringCorrected.java,---,False,TN,
+17.1.3,BrokenMacCorrected.java,HmacSHA256,False,TN,
+1.2.1,PredictableCryptographicKeyABICase1.java,Static/Contant Key,True,TP,166
+18.2.1,CredentialInStringABICase1.java,Credential in String,True,TP,94
+2.2.1,PredictablePBEPasswordABICase1.java,Static/Contant password,True,TP,190
+3.2.1,PredictableKeyStorePasswordABICase1.java,Static/Constant Password,True,TP,178 180
+7.2.1,HttpProtocolABICase1.java,HTTP,True,TP,130
+9.2.1,PredictableSeedsABICase1.java,Constant Seed,True,TP,202
+9.2.2,PredictableSeedsABICase2.java,Constant Seed,True,TP,203
+10.2.1,StaticSaltsABICase1.java,Static/Constant Salt,True,FN,
+11.2.1,EcbInSymmCryptoABICase1.java,Usage of ECB,True,TP,114
+12.2.1,StaticInitializationVectorABICase1.java,Static/Constant IV,True,TP,220
+13.2.1,LessThan1000IterationPBEABICase1.java,PBE iteration < 1000,True,TP,156
+14.2.1,BrokenCryptoABICase1.java,DES used,True,TP,0 1 2
+14.2.2,BrokenCryptoABICase2.java,Blowfish used,True,TP,8
+14.2.3,BrokenCryptoABICase3.java,RC4 used,True,TP,9
+14.2.4,BrokenCryptoABICase4.java,RC2 used,True,TP,10
+14.2.5,BrokenCryptoABICase9.java,IDEA used,True,TP,16 19
+15.2.1,InsecureAsymmetricCipherABICase1.java,RSA keysize 1024 bits,True,TP,141
+16.2.1,BrokenHashABICase1.java,SHA1 used,True,TP,55
+16.2.2,BrokenHashABICase2.java,MD5 used,True,TP,59
+16.2.3,BrokenHashABICase3.java,MD4 used,True,TP,60
+16.2.4,BrokenHashABICase4.java,MD2 used,True,TP,61
+1.3.1,PredictableCryptographicKeyABICase3.java,Static/Contant Key,True,TP,169
+18.3.1,CredentialInStringABICase3.java,Credential in String,True,TP,96
+2.3.1,PredictablePBEPasswordABICase3.java,Static/Contant password,True,TP,191
+3.3.1,PredictableKeyStorePasswordABICase3.java,Static/Constant Password,True,TP,182
+7.3.1,HttpProtocolABICase3.java,HTTP,True,TP,134
+9.3.1,PredictableSeedsABICase5.java,Constant Seed,True,TP,207
+9.3.2,PredictableSeedsABICase6.java,Constant Seed,True,TP,209
+10.3.1,StaticSaltsABICase3.java,Static/Constant Salt,True,TP,232
+11.3.1,EcbInSymmCryptoABICase3.java,Usage of ECB,True,TP,116
+12.3.1,StaticInitializationVectorABICase3.java,Static/Constant IV,True,TP,222
+13.3.1,LessThan1000IterationPBEABICase3.java,PBE iteration < 1000,True,TP,157
+14.3.1,BrokenCryptoABICase11.java,DES used,True,TP,4
+14.3.2,BrokenCryptoABICase12.java,Blowfish used,True,TP,5
+14.3.3,BrokenCryptoABICase13.java,RC4 used,True,TP,6
+14.3.4,BrokenCryptoABICase14.java,RC2 used,True,TP,7
+14.3.5,BrokenCryptoABICase15.java,IDEA used,True,TP,11
+15.3.1,InsecureAsymmetricCipherABICase3.java,RSA keysize 1024 bits,True,TP,143
+16.3.1,BrokenHashABICase9.java,SHA1 used,True,TP,66
+16.3.2,BrokenHashABICase10.java,MD5 used,True,TP,56
+16.3.3,BrokenHashABICase11.java,MD4 used,True,TP,57
+16.3.4,BrokenHashABICase12.java,MD2 used,True,TP,58
+1.4.1,PredictableCryptographicKeyABSCase1.java,Static/Contant Key,True,TP,172 173
+18.4.1,CredentialInStringABSCase1.java,Credential in String,,missing verdict,100 101 107
+2.4.1,PredictablePBEPasswordABSCase1.java,Static/Contant password,True,FN,
+3.4.1,PredictableKeyStorePasswordABSCase1.java,Static/Constant Password,True,TP,186
+7.4.1,HttpProtocolABSCase1.java,HTTP,True,TP,137
+9.4.1,PredictableSeedsABSCase1.java,Constant Seed,True,TP,213
+9.4.2,PredictableSeedsABSCase2.java,Constant Seed,True,TP,214
+10.4.1,StaticSaltsABSCase1.java,Static/Constant Salt,True,TP,242
+11.4.1,EcbInSymmCryptoABSCase1.java,Usage of ECB,True,TP,120
+12.4.1,StaticInitializationVectorABSCase1.java,Static/Constant IV,True,TP,225
+13.4.1,LessThan1000IterationPBEABSCase1.java,PBE iteration < 1000,True,TP,163
+14.4.1,BrokenCryptoABSCase1.java,DES used,True,TP,44
+14.4.2,BrokenCryptoABSCase2.java,Blowfish used,True,TP,45
+14.4.3,BrokenCryptoABSCase3.java,RC4 used,True,TP,46
+14.4.4,BrokenCryptoABSCase4.java,RC2 used,True,TP,47
+14.4.5,BrokenCryptoABSCase5.java,IDEA used,True,TP,51
+16.4.1,BrokenHashABSCase1.java,SHA1 used,True,TP,81
+16.4.2,BrokenHashABSCase2.java,MD5 used,True,TP,82
+16.4.3,BrokenHashABSCase3.java,MD4 used,True,TP,83
+16.4.4,BrokenHashABSCase4.java,MD2 used,True,TP,84
+18.5.1,CredentialInStringABHCase1.java,Credential in String,True,TP,93
+1.5.2,PredictableCryptographicKeyABHCase2.java,Static/Contant Key,True,TP,167
+2.5.1,PredictablePBEPasswordABHCase1.java,---,False,TN,
+2.5.2,PredictablePBEPasswordABHCase2.java,Static/Contant password,True,TP,192
+3.5.1,PredictableKeyStorePasswordABHCase1.java,---,False,FP,176
+3.5.2,PredictableKeyStorePasswordABHCase2.java,Static/Constant Password,True,TP,177
+9.5.1,PredictableSeedsABHCase2.java,Constant Seed,True,TP,201
+9.5.2,PredictableSeedsABHCase4.java,Constant Seed,True,TP,205
+10.5.2,StaticSaltsABHCase1.java,Static/Constant Salt,True,TP,229
+12.5.1,StaticInitializationVectorABHCase1.java,Static/Constant IV,True,TP,218
+12.5.2,StaticInitializationVectorABHCase2.java,Static/Constant IV,True,TP,219
+13.5.1,LessThan1000IterationPBEABHCase1.java,PBE iteration < 1000,True,TP,158
+1.6.1,PredictableCryptographicKeyABICase2.java,Static/Contant Key,True,TP,168
+18.6.1,CredentialInStringABICase2.java,Credential in String,True,FN,
+2.6.1,PredictablePBEPasswordABICase2.java,Static/Contant password,True,TP,193
+3.6.1,PredictableKeyStorePasswordABICase2.java,Static/Constant Password,True,TP,181
+7.6.1,HttpProtocolABICase2.java,HTTP,True,FN,
+9.6.1,PredictableSeedsABICase3.java,Constant Seed,True,TP,204
+9.6.2,PredictableSeedsABICase4.java,Constant Seed,True,TP,206
+10.6.1,StaticSaltsABICase2.java,Static/Constant Salt,True,TP,231
+11.6.1,EcbInSymmCryptoABICase2.java,Usage of ECB,True,TP,115
+12.6.1,StaticInitializationVectorABICase2.java,Static/Constant IV,True,TP,221
+13.6.1,LessThan1000IterationPBEABICase2.java,PBE iteration < 1000,True,TP,159
+14.6.1,BrokenCryptoABICase5.java,DES used,True,TP,12
+14.6.2,BrokenCryptoABICase6.java,Blowfish used,True,TP,13
+14.6.3,BrokenCryptoABICase7.java,RC4 used,True,TP,14
+14.6.4,BrokenCryptoABICase8.java,RC2 used,True,TP,15
+14.6.5,BrokenCryptoABICase10.java,IDEA used,True,TP,3
+15.6.1,InsecureAsymmetricCipherABICase2.java,RSA keysize 1024 bits,True,TP,142
+16.6.1,BrokenHashABICase5.java,SHA1 used,True,TP,62
+16.6.2,BrokenHashABICase6.java,MD5 used,True,TP,63
+16.6.3,BrokenHashABICase7.java,MD4 used,True,TP,64
+16.6.4,BrokenHashABICase8.java,MD2 used,True,TP,65
+1.7.1,PredictableCryptographicKeyABPSCase1.java,---,False,TN,
+2.7.1,PredictablePBEPasswordABPSCase1.java,---,False,TN,
+3.7.1,PredictableKeyStorePasswordABPSCase1.java,---,False,FP,183
+7.7.1,HttpProtocolABPSCase1.java,---,False,TN,
+9.7.1,PredictableSeedsABPSCase1.java,---,False,TN,
+9.7.2,PredictableSeedsABPSCase2.java,---,False,FP,212
+10.7.1,StaticSaltsABPSCase1.java,---,False,TN,
+11.7.1,EcbInSymmCryptoABPSCase1.java,---,False,TN,
+12.7.1,StaticInitializationVectorABPSCase1.java,---,False,TN,
+13.7.1,LessThan1000IterationPBEABPSCase1.java,---,False,TN,
+14.7.1,BrokenCryptoABPSCase1.java,---,False,TN,
+14.7.2,BrokenCryptoABPSCase2.java,---,False,TN,
+14.7.3,BrokenCryptoABPSCase3.java,---,False,TN,
+14.7.4,BrokenCryptoABPSCase4.java,---,False,TN,
+14.7.5,BrokenCryptoABPSCase5.java,---,False,TN,
+15.7.1,InsecureAsymmetricCipherABPSCase1.java,---,False,TN,
+16.7.1,BrokenHashABPSCase1.java,---,False,TN,
+16.7.2,BrokenHashABPSCase2.java,---,False,TN,
+16.7.3,BrokenHashABPSCase3.java,---,False,TN,
+16.7.4,BrokenHashABPSCase4.java,---,False,TN,
+1.8.1,"PredictableCryptographicKeyABMCCase1.java
+PredictableCryptographicKeyABMC1.java",Static/Contant Key,True,TP,170
+18.8.1,"CredentialInStringABMCCase1.java
+CredentialInStringABMC1.java",Credential in String,True,TP,97 103 107
+2.8.1,"PredictablePBEPasswordABMCCase1.java
+PredictablePBEPasswordABMC1.java",Static/Contant password,True,TP,194
+3.8.1,"PredictableKeyStorePasswordABMCCase1.java
+PredictableKeyStorePasswordABMC1.java",Static/Constant Password,True,TP,183
+7.8.1,"HttpProtocolABMCCase1.java
+HttpProtocolABMC1.java",HTTP,True,TP,135
+9.8.1,"PredictableSeedsABMCCase1.java
+PredictableSeedsABMC1.java",Constant Seed,True,TP,208
+9.8.2,"PredictableSeedsABPMCase2.java
+PredictableSeedsABPM2.java",Constant Seed,True,missing source,
+10.8.1,"StaticSaltsABMCCase1.java
+StaticSaltsABMC1.java",Static/Constant Salt,True,TP,235
+11.8.1,"EcbInSymmCryptoABMCCase1
+EcbInSymmCryptoABMC1",Usage of ECB,True,TP,118
+12.8.1,"StaticInitializationVectorABMCCase1.java
+StaticInitializationVectorABMC1.java",Static/Constant IV,True,FN,
+13.8.1,"LessThan1000IterationPBEABMCCase1.java
+LessThan1000IterationPBEABMC1.java",PBE iteration < 1000,True,TP,160 161
+14.8.1,"BrokenCryptoABMCCase1.java
+BrokenCryptoABMC1.java",DES used,True,TP,24
+14.8.2,"BrokenCryptoABMCCase2.java
+BrokenCryptoABMC2.java",Blowfish used,True,TP,25
+14.8.3,"BrokenCryptoABMCCase3.java
+BrokenCryptoABMC3.java",RC4 used,True,TP,31
+14.8.4,"BrokenCryptoABMCCase4.java
+BrokenCryptoABMC4.java",RC2 used,True,TP,32
+14.8.5,"BrokenCryptoABMCCase5.java
+BrokenCryptoABMC5.java",IDEA used,True,TP,33
+15.8.1,"InsecureAsymmetricCipherABMCCase1.java
+InsecureAsymmetricCipherABMC1.java",RSA keysize 1024 bits,True,TP,145
+16.8.1,"BrokenHashABMCCase1.java
+BrokenHashABMC1.java",SHA1 used,True,TP,69
+16.8.2,"BrokenHashABMCCase2.java
+BrokenHashABMC2.java",MD5 used,True,TP,73
+16.8.3,"BrokenHashABMCCase3.java
+BrokenHashABMC3.java",MD4 used,True,TP,74
+16.8.4,"BrokenHashABMCCase4.java
+BrokenHashABMC4.java",MD2 used,True,TP,75
