@@ -1,6 +1,21 @@
 # Cypherly Labs Atlas
 
-Find cryptographic dependencies in source, review quantum exposure, and plan migration. Apache-2.0. Static analysis needs no model account.
+Cypherly Atlas is an open-source post-quantum readiness tool. It finds where source code depends on cryptography, records evidence for each site, and helps teams plan a migration to post-quantum algorithms before the standards deadline. Apache-2.0. Static analysis needs no model account.
+
+Read the research write-up: [Before you replace RSA, find where you use it](https://cypherly.co/blog/atlas-cryptography-inventory). It covers the 2026 lab disclosures, the Google Quantum AI paper on elliptic curve key recovery within Bitcoin block times, how the dashboard works, and the four-model benchmark.
+
+## Benchmark
+
+We ran the same 205 input paths from CryptoAPI-Bench through four models. 179 cases were graded.
+
+| Model | Vulnerable cases found | Safe cases cleared | Overall accuracy |
+|---|---:|---:|---:|
+| gpt-4.1 | 137 / 142 | 34 / 37 | 95.5% |
+| gpt-4.1-mini | 137 / 142 | 33 / 37 | 95.0% |
+| gpt-6.2-sol | 127 / 142 | 35 / 37 | 90.5% |
+| gpt-4o-mini | 111 / 142 | 29 / 37 | 78.2% |
+
+Each model ran once and judged its own claims. A detection required a supported claim identifying the expected issue in a matching source file. The corpus measures Java cryptographic API misuse, not PQC detection accuracy. Full case grades, findings and method: [benchmarks/cryptoapi-bench/2026-12-09](https://github.com/Cypherly/Atlas/tree/main/benchmarks/cryptoapi-bench/2026-12-09).
 
 ## Start locally
  
